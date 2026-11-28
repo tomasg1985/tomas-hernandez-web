@@ -1,4 +1,4 @@
-# 🌐 Portfolio Profesional | Tomás Hernández
+# Portfolio Profesional | Tomás Hernández
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -62,7 +62,7 @@ Actualmente complemento mi perfil creativo con desarrollo web (**HTML, CSS, Java
 
 ---
 
-## 📬 Contacto & Redes
+## Contacto & Redes
 
 - **Ubicación:** Buenos Aires, Argentina
 - **Email:** [tomasgabrielh@gmail.com](mailto:tomasgabrielh@gmail.com)
