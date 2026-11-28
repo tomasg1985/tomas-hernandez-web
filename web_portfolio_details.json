@@ -20,9 +20,13 @@
             "JAVASCRIPT",
             "APIREST"
         ],
-        "banner_image": "./assets/banner-placeholder.svg",
-        "capture-image": "./assets/banner-placeholder-2.svg",
-        "gallery_images": []
+        "banner_image": "./assets/banners/banner-techno-store.jpg",
+        "capture-image": "./assets/banners/Elegí tu compu.jpg",
+        "gallery_images": [
+            "./assets/thumbnails/TecPuntos.jpg",
+            "./assets/thumbnails/Gaming.jpg",
+            "./assets/thumbnails/Casa conectada.jpg"
+        ]
     },
     {
         "id": 2,
