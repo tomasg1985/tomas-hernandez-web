@@ -126,7 +126,7 @@ function showProjectCards(projects, section) {
             ` : ''}
             <div class="showcase-cards-container">
             ${projects.map((project, index) => {
-                const projectDetailsUrl = `portfolio-details.html?id=${encodeURIComponent(project.id)}&type=design&section=${encodeURIComponent(project.section)}`;
+                const projectDetailsUrl = `certifications-details.html?id=${encodeURIComponent(project.id)}`;
                 const isVideoProject = typeof project.view_project === 'string'
                     && /\.mp4(?:$|[?#])/i.test(project.view_project);
                 const localizedTag = getLocalizedValue(project, 'project_tag');
@@ -187,9 +187,7 @@ function showProjectCards(projects, section) {
 
     certificationsShowcase.querySelectorAll('.project-details-link').forEach(link => {
         link.addEventListener('click', () => {
-            localStorage.setItem('selectedProjectId', link.dataset.projectId);
-            localStorage.setItem('selectedPortfolioType', link.dataset.portfolioType);
-            localStorage.setItem('selectedProjectSection', link.dataset.projectSection);
+            localStorage.setItem('selectedCertificationId', link.dataset.projectId);
         });
     });
 

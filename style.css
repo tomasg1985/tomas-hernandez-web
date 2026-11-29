@@ -666,7 +666,7 @@ header {
     display: -webkit-box;
       -webkit-box-orient: vertical;
       -webkit-line-clamp: 3;
-  overflow: hidden;
+    overflow: hidden;
     text-align: justify;
     color: #727272;
   }
@@ -1197,6 +1197,310 @@ header {
     grid-template-columns: minmax(0, 1fr);
     padding-inline: 20px;
   }
+}
+
+/*==========================================================
+   Certificates Section
+============================================================*/
+.certificates-main-container{
+  width: 100%;
+  display: grid;
+}
+
+.certificates-section{
+  margin: auto;
+  padding: 20px;
+  width: 100%;
+  max-width: 2800px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0px;
+}
+
+.tecnical-section{
+  margin: 20px 0px 30px 0px;
+}
+
+.certrificate-showcase{
+  width: 100%;
+  max-width: 2000px;
+  padding: 30px;
+}
+
+.gallery-showcase{
+  padding: 20px;
+  width: 100%;
+  display: grid;
+  gap: 15px;
+}
+
+.main-certificate{
+  width: 100%;
+}
+
+.gallery-showcase{
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+  gap: 15px;
+}
+
+.certrificate-technical-review{
+  margin: auto;
+  padding: 40px;
+}
+
+.tecnical-section{
+  width: 100%;
+  display: grid;
+  grid-template-columns: 80px 600px;
+  gap: 5px;
+}
+
+.certificate-headline{
+  color: #f5a300;
+  font-size: 16px;
+}
+
+.certificate-program-description-title{
+  margin-top: 8px;
+  font-size: 33px;
+  font-weight: 700;
+  color: #3f3f3f;
+}
+
+.tecnical-content{
+  margin: auto;
+}
+
+.tecnical-title{
+  font-weight: 600;
+  font-size: 14px;
+  color: #6d6d6d;
+}
+
+.duration-time{
+  font-weight: 800;
+  font-size: 30px;
+  color: #f5a300;
+}
+
+.program-description{
+  margin-top: 5px;
+  width: 100%;
+  max-width: 1000px;
+  font-size: 12px;
+  color: #6d6d6d;
+  line-height: 15px;
+}
+
+.duration-dates-container{
+  margin-top: 10px;
+  width: 100%;
+  max-width: 340px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.start-date{
+  font-weight: 600;
+  font-size: 12px;
+  color: #3b3b3b;
+}
+
+.end-date{
+  font-weight: 600;
+  font-size: 12px;
+  color: #3b3b3b;
+}
+
+.area-title{
+  font-size: 20px;
+  font-weight: 600;
+  color: #f5a300;
+}
+
+@media (max-width:1000px) {
+  .certificates-section{
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    padding: 72px clamp(24px, 7vw, 60px);
+  }
+
+  .certrificate-technical-review{
+  margin: auto;
+  padding: 10px;
+}
+}
+
+@media (max-width:560px) {
+  .certificates-section{
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+    padding: 7px clamp(24px, 7vw, 60px);
+  }
+
+  .certrificate-technical-review{
+    width: 100%;
+    padding: 10px;
+  }
+
+  .certificate-headline{
+    font-size: 16px;
+  }
+
+  .certificate-program-description-title{
+    font-size: 35px;
+  }
+
+  .tecnical-section{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 80px 350px;
+    gap: 5px;
+  }
+
+  .program-description{
+    margin-top: 5px;
+    width: 100%;
+    max-width: 700px;
+    font-size: 12px;
+    color: #6d6d6d;
+    line-height: 15px;
+    display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+    overflow: hidden;
+    text-align: justify;
+  }
+}
+
+
+
+@media (max-width:510px) {
+  .certificates-section{
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+    padding: 7px clamp(24px, 7vw, 60px);
+  }
+
+  .certrificate-technical-review{
+    width: 100%;
+    padding: 10px;
+  }
+
+  .certificate-headline{
+    font-size: 16px;
+  }
+
+  .certificate-program-description-title{
+    font-size: 35px;
+  }
+
+  .tecnical-section{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 80px 300px;
+    gap: 5px;
+  }
+
+  .program-description{
+    margin-top: 5px;
+    width: 100%;
+    max-width: 600px;
+    font-size: 12px;
+    color: #6d6d6d;
+    line-height: 15px;
+    display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+    overflow: hidden;
+    text-align: justify;
+  }
+}
+
+.certificate-viewer {
+  position: relative;
+  width: 100%;
+}
+
+.certificate-viewer .main-certificate {
+  display: block;
+}
+
+.certificate-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(42, 42, 42, 0.85);
+  color: #fff;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.certificate-arrow:hover {
+  background: #f5b400;
+  color: #2a2a2a;
+}
+
+.certificate-arrow svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.certificate-arrow-prev { left: 12px; }
+.certificate-arrow-next { right: 12px; }
+
+.certificate-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.certificate-dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #cfcfcf;
+  cursor: pointer;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.certificate-dot.is-active {
+  background: #f5b400;
+  transform: scale(1.3);
+}
+
+.gallery-thumb {
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 160ms ease;
+}
+
+.gallery-thumb:hover,
+.gallery-thumb.is-active {
+  opacity: 1;
+}
+
+.gallery-thumb.is-active {
+  outline: 3px solid #f5b400;
+  outline-offset: 2px;
 }
 
 /* =========================================================
@@ -3685,12 +3989,21 @@ body.gallery-lightbox-open {
 
 .details-status,
 .details-links {
-  padding: 40px;
+  padding: 60px;
   text-align: center;
 }
 
 [hidden] {
   display: none !important;
+}
+
+.not-found-page{
+  padding: 15px 25px;
+  text-decoration: none;
+  font-size: 16px;
+  color: #3d3d3d;
+  background-color: #f5b400;
+  border-radius: 25px;
 }
 
 .headline {

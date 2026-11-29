@@ -29,6 +29,36 @@
                 "tech_tags": ["PYTHON"],
                 "keywords": ["python", "programming", "coding", "backend", "scripting", "development", "certification", "course", "talento tech"]
             }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
+            }
         }
     },
     {
@@ -60,6 +90,36 @@
                 "published": "Published: Dic 2026",
                 "tech_tags": ["HTML", "CSS", "JAVASCRIPT"],
                 "keywords": ["frontend", "front-end", "javascript", "js", "html", "html5", "css", "css3", "web", "web development", "e-commerce", "online store", "web coding", "certification", "talento tech"]
+            }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
             }
         }
     },
@@ -93,6 +153,36 @@
                 "tech_tags": ["REACTJS", "JSX", "VITE"],
                 "keywords": ["react", "react.js", "reactjs", "javascript", "js", "jsx", "vite", "frontend", "front-end", "spa", "components", "web development", "ui", "certification", "talento tech"]
             }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
+            }
         }
     },
     {
@@ -124,6 +214,36 @@
                 "published": "Published: --",
                 "tech_tags": ["JAVA"],
                 "keywords": ["java", "backend", "back-end", "object-oriented programming", "oop", "api", "server", "programming language", "backend development", "certification", "talento tech"]
+            }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
             }
         }
     },
@@ -157,6 +277,36 @@
                 "tech_tags": ["NODE JS"],
                 "keywords": ["node", "node.js", "nodejs", "javascript", "js", "backend", "back-end", "express", "rest api", "server", "backend development", "certification", "talento tech"]
             }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
+            }
         }
     },
     {
@@ -188,6 +338,93 @@
                 "published": "Published: Oct 2026",
                 "tech_tags": ["ARTIFICIAL INTELLIGENCE"],
                 "keywords": ["ai", "ai agents", "artificial intelligence", "business", "automation", "oracle", "one", "enterprise", "workflows", "productivity", "prompts", "ai immersion"]
+            }
+        },
+        "details": {
+            "cover": "./assets/certificates/inmersion.png",
+            "gallery": [
+                "./assets/certificates/alfabetizacion-01.png",
+                "./assets/certificates/datos para negocios-01.png",
+                "./assets/certificates/etica-01.png",
+                "./assets/certificates/gestion de redes sociales.png",
+                "./assets/certificates/gobernanza-01.png",
+                "./assets/certificates/ia en el trabajo-01.png",
+                "./assets/certificates/ia para marketing-01.png",
+                "./assets/certificates/liderazgo-01.png",
+                "./assets/certificates/marketing-01.png",
+                "./assets/certificates/mindset-01.png",
+                "./assets/certificates/produccion de contenido-01.png"
+            ],
+            "duration_value": "4 meses",
+            "start_date": "5 Nov 2026",
+            "end_date": "",
+            "areas": [
+                {
+                    "icon": "./assets/icons/briefcase.png",
+                    "es": {
+                        "title": "IA para ventas y comercial",
+                        "description": "El programa completo tuvo una duración total de 4 meses en los cuales se abordaron temas relacionados al uso de la IA aplicado a los negocios, el marketing y las finanzas."
+                    },
+                    "en": {
+                        "title": "AI for sales and commerce",
+                        "description": "The full program lasted 4 months and covered topics related to the use of AI applied to business, marketing and finance."
+                    }
+                },
+                {
+                    "icon": "./assets/icons/money.png",
+                    "es": {
+                        "title": "IA para finanzas",
+                        "description": "El programa completo tuvo una duración total de 4 meses en los cuales se abordaron temas relacionados al uso de la IA aplicado a los negocios, el marketing y las finanzas."
+                    },
+                    "en": {
+                        "title": "AI for finance",
+                        "description": "The full program lasted 4 months and covered topics related to the use of AI applied to business, marketing and finance."
+                    }
+                },
+                {
+                    "icon": "./assets/icons/graph.png",
+                    "es": {
+                        "title": "IA para marketing y contenido",
+                        "description": "Este programa abordó temáticas como la gobernanza de los datos, el uso de los agentes y su creación para adaptarlos a las necesidades de cada negocio. También pasamos por la automatización y creación de contenido para las redes sociales, imágenes, entre otros."
+                    },
+                    "en": {
+                        "title": "AI for marketing and content",
+                        "description": "This program covered topics such as data governance, the use of agents and how to build them to fit each business's needs. It also covered content automation and content creation for social media, images and more."
+                    }
+                },
+                {
+                    "icon": "./assets/icons/avatar.png",
+                    "es": {
+                        "title": "IA para recursos humanos",
+                        "description": "El programa completo tuvo una duración total de 4 meses en los cuales se abordaron temas relacionados al uso de la IA aplicado a los negocios, el marketing y las finanzas."
+                    },
+                    "en": {
+                        "title": "AI for human resources",
+                        "description": "The full program lasted 4 months and covered topics related to the use of AI applied to business, marketing and finance."
+                    }
+                }
+            ],
+            "i18n": {
+                "es": {
+                    "headline": "ONE | Inmersión: Agentes de IA para negocios",
+                    "topics_title": "Temas tratados durante la inmersión:",
+                    "duration_label": "Duración:",
+                    "duration_description": "El programa completo tuvo una duración total de 4 meses en los cuales se abordaron temas relacionados al uso de la IA aplicado a los negocios, el marketing, las finanzas y recursos humanos.",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "ONE | Immersion: AI Agents for Business",
+                    "topics_title": "Topics covered during the immersion:",
+                    "duration_label": "Duration:",
+                    "duration_description": "The full program lasted 4 months and covered topics related to the use of AI applied to business, marketing, finance and human resources.",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
             }
         }
     },
@@ -221,6 +458,36 @@
                 "tech_tags": ["ARTIFICIAL INTELLIGENCE"],
                 "keywords": ["ai builder", "one", "oracle", "ai", "artificial intelligence", "prompts", "marketing", "finance", "entrepreneurship", "ai tools", "generative ai", "automation"]
             }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
+            }
         }
     },
     {
@@ -252,6 +519,36 @@
                 "published": "Published: Aug 2026",
                 "tech_tags": ["CLOUD COMPUTING"],
                 "keywords": ["aws", "amazon web services", "cloud", "cloud computing", "cloud job roles", "infrastructure", "aws certification", "cloud career"]
+            }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
             }
         }
     },
@@ -285,6 +582,36 @@
                 "tech_tags": ["CLOUD COMPUTING"],
                 "keywords": ["aws", "cloud ops", "cloud operations", "amazon web services", "devops", "cloud computing", "infrastructure", "orchestration", "monitoring", "servers"]
             }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
+            }
         }
     },
     {
@@ -316,6 +643,36 @@
                 "published": "Published: --",
                 "tech_tags": ["ARTIFICIAL INTELLIGENCE"],
                 "keywords": ["aws ai", "ai practitioner", "amazon web services", "artificial intelligence", "generative ai", "machine learning", "aws certification", "cloud ai"]
+            }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
             }
         }
     },
@@ -349,6 +706,36 @@
                 "tech_tags": ["UX/UI"],
                 "keywords": ["ux", "ui", "ux/ui", "user experience", "user interface", "web design", "apps", "figma", "wireframes", "prototyping", "design system"]
             }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
+            }
         }
     },
     {
@@ -380,6 +767,36 @@
                 "published": "Published: May 2025",
                 "tech_tags": ["INGLES"],
                 "keywords": ["english", "languages", "pre-intermediate", "bilingual", "conversation", "employability", "technical english", "certification"]
+            }
+        },
+        "details": {
+            "cover": "",
+            "gallery": [],
+            "duration_value": "",
+            "start_date": "",
+            "end_date": "",
+            "areas": [],
+            "i18n": {
+                "es": {
+                    "headline": "",
+                    "topics_title": "Temas tratados:",
+                    "duration_label": "Duración:",
+                    "duration_description": "",
+                    "start_label": "Fecha inicio:",
+                    "end_label": "Fecha fin:",
+                    "end_fallback": "No disponible",
+                    "area_label": "Área:"
+                },
+                "en": {
+                    "headline": "",
+                    "topics_title": "Topics covered:",
+                    "duration_label": "Duration:",
+                    "duration_description": "",
+                    "start_label": "Start date:",
+                    "end_label": "End date:",
+                    "end_fallback": "Not available",
+                    "area_label": "Area:"
+                }
             }
         }
     }

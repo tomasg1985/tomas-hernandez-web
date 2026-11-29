@@ -6,6 +6,7 @@
     <title>Portfolio | Detalles</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://googleapis.com">
+    <script src="i18n.js" defer></script>
     <script src="navigation.js" defer></script>
 </head>
 <body>
@@ -27,23 +28,27 @@
         </button>
         <ul class="portfolio-nav-list" id="primary-navigation">
             <a class="portfolio-nav-link" href="index.html">
-                <li class="portfolio-nav-list-item">INICIO</li>
+                <li class="portfolio-nav-list-item" data-i18n="nav.home">INICIO</li>
             </a>
             <a class="portfolio-nav-link" href="about.html">
-                <li class="portfolio-nav-list-item">SOBRE MI</li>
+                <li class="portfolio-nav-list-item" data-i18n="nav.about">SOBRE MI</li>
             </a>
             <a class="portfolio-nav-link" href="portfolio.html">
-                <li class="portfolio-nav-list-item">PORTFOLIO</li>
+                <li class="portfolio-nav-list-item" data-i18n="nav.portfolio">PORTFOLIO</li>
             </a>
             <a class="portfolio-nav-link" href="certifications.html">
-                <li class="portfolio-nav-list-item">CERTIFICACIONES</li>
+                <li class="portfolio-nav-list-item" data-i18n="nav.certifications">CERTIFICACIONES</li>
             </a>
             <a class="portfolio-nav-link" href="contact.html">
-                <li class="portfolio-nav-list-item">CONTACTO</li>
+                <li class="portfolio-nav-list-item" data-i18n="nav.contact">CONTACTO</li>
             </a>
             <!--<a class="portfolio-nav-link" href="#">
                 <button class="portfolio-button-2" type="button">DESCARGAR PORTFOLIO<svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 17v4h14v-4"/></svg></button>
             </a>-->
+            <div class="lang-switch-light-background" role="group" aria-label="Idioma">
+                <button type="button" data-lang-button="es" aria-pressed="true">ES</button>
+                <button type="button" data-lang-button="en" aria-pressed="false">EN</button>
+            </div>
         </ul>
     </nav>
 
@@ -60,8 +65,9 @@
         <section id="details-container" class="banner">
             <p id="details-status" class="details-status" role="status" hidden></p>
             <p id="details-links" class="details-links" hidden>
-                <a href="web-portfolio.html">Portfolio web</a> |
-                <a href="design-portfolio.html">Portfolio diseño</a>
+                <a class="not-found-page" href="web-portfolio.html">Volver a Portfolio web</a> |
+                <a class="not-found-page" href="design-portfolio.html">Volver a Portfolio diseño</a> |
+                <a class="not-found-page" href="certifications.html">Volver a Certificaciones</a>
             </p>
             <div id="details-content" class="main-showcase-description-main" hidden></div>
         </section>
