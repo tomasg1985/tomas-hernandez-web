@@ -9,6 +9,8 @@ const certificationsSections = {
 const searchInput = document.getElementById('design-project-search');
 const keywordSearchInput = document.getElementById('design-keyword-search');
 const showAllProjectsButton = document.getElementById('show-all-certifications');
+const popularityFilter = document.querySelector('.popularity');
+const specialtyFilter = document.querySelector('.tech-stack');
 
 let allProjects = [];
 const expandedCertificationSections = new Set();
@@ -100,7 +102,7 @@ function initializeCertificationCarousel(certificationsShowcase) {
     updateCertificationCarouselButtons(carousel);
 }
 
-function showProjectCards(projects, section) {
+function showProjectCards(projects, section, showEmptyMessage) {
     const certificationsShowcase = certificationsSections[section];
 
     if (!certificationsShowcase) {
@@ -110,7 +112,9 @@ function showProjectCards(projects, section) {
     updateMoreCertificationsControl(section, projects.length);
 
     if (projects.length === 0) {
-        certificationsShowcase.innerHTML = `<p>${t('nav.no_projects_found', 'No se encontraron proyectos.')}</p>`;
+        certificationsShowcase.innerHTML = showEmptyMessage
+            ? `<p>${t('nav.no_projects_found', 'No se encontraron proyectos.')}</p>`
+            : '';
         return;
     }
 
@@ -203,6 +207,14 @@ function showProjectCards(projects, section) {
 function renderProjects() {
     const projectTerm = normalizeSearchText(searchInput.value);
     const keywordTerm = normalizeSearchText(keywordSearchInput.value);
+    const popularity = popularityFilter.value;
+    const category = specialtyFilter.value;
+    const hasActiveFilters = Boolean(
+        projectTerm
+        || keywordTerm
+        || popularity !== 'default'
+        || category !== 'default'
+    );
     const visibleProjects = allProjects.filter(project => {
         const localizedTitle = getLocalizedValue(project, 'title');
         const localizedDescription = getLocalizedValue(project, 'description');
@@ -229,21 +241,34 @@ function renderProjects() {
         const keywords = normalizeSearchText(
             Array.isArray(localizedKeywords) ? localizedKeywords.join(' ') : ''
         );
-
         return (!projectTerm || searchableText.includes(projectTerm))
-            && (!keywordTerm || keywords.includes(keywordTerm));
+            && (!keywordTerm || keywords.includes(keywordTerm))
+            && window.portfolioFilters.matches(project, {
+                popularity,
+                category
+            });
     });
 
     Object.keys(certificationsSections).forEach(section => {
-        showProjectCards(
-            visibleProjects.filter(project => project.section === section),
-            section
+        const sectionProjects = visibleProjects.filter(project => project.section === section);
+        window.portfolioFilters.setSectionVisibility(
+            certificationsSections[section],
+            hasActiveFilters ? sectionProjects.length > 0 : null
         );
+        showProjectCards(sectionProjects, section, !hasActiveFilters);
     });
+
+    window.portfolioFilters.setEmptyResultsState(
+        document.querySelector('.filter-section-container'),
+        hasActiveFilters && visibleProjects.length === 0,
+        t('nav.no_projects_found', 'No se encontraron proyectos.')
+    );
 }
 
 searchInput.addEventListener('input', renderProjects);
 keywordSearchInput.addEventListener('input', renderProjects);
+popularityFilter.addEventListener('change', renderProjects);
+specialtyFilter.addEventListener('change', renderProjects);
 
 document.querySelectorAll('.view-more-link[data-project-section]').forEach(control => {
     control.addEventListener('click', event => {
@@ -282,6 +307,8 @@ window.addEventListener('languagechange', () => {
 showAllProjectsButton.addEventListener('click', () => {
     searchInput.value = '';
     keywordSearchInput.value = '';
+    popularityFilter.value = 'default';
+    specialtyFilter.value = 'default';
     renderProjects();
 });
 

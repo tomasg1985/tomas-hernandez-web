@@ -408,6 +408,44 @@ header {
   stroke-width: 1.45;
 }
 
+.floating-whatsapp-button {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 40;
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: #25d366;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.24);
+  transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.floating-whatsapp-button svg {
+  width: 32px;
+  height: 32px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.floating-whatsapp-button:hover {
+  background: #1ebe5d;
+  box-shadow: 0 9px 22px rgba(0, 0, 0, 0.3);
+  transform: translateY(-3px);
+}
+
+.floating-whatsapp-button:focus-visible {
+  outline: 3px solid #2a2a2a;
+  outline-offset: 4px;
+}
+
 .resume-download {
   margin-bottom: 75px;
   padding: 15px 10px 10px 0px;
@@ -774,9 +812,11 @@ header {
 
   .hobie{
     margin: auto;
+    width: 100%;
+    min-width: 0;
     display: grid;
-    grid-template-columns: 110px 280px;
-    
+    grid-template-columns: minmax(80px, 110px) minmax(0, 1fr);
+    gap: 12px;
   }
 
   .hobie-data{
@@ -1253,7 +1293,7 @@ header {
 .tecnical-section{
   width: 100%;
   display: grid;
-  grid-template-columns: 80px 600px;
+  grid-template-columns: 80px minmax(0, 1fr);
   gap: 5px;
 }
 
@@ -1300,6 +1340,7 @@ header {
   max-width: 340px;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
 }
 
 .start-date{
@@ -1356,8 +1397,13 @@ header {
   .tecnical-section{
     width: 100%;
     display: grid;
-    grid-template-columns: 80px 350px;
+    grid-template-columns: 64px minmax(0, 1fr);
     gap: 5px;
+  }
+
+  .duration-dates-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
   }
 
   .program-description{
@@ -1400,7 +1446,7 @@ header {
   .tecnical-section{
     width: 100%;
     display: grid;
-    grid-template-columns: 80px 300px;
+    grid-template-columns: 64px minmax(0, 1fr);
     gap: 5px;
   }
 
@@ -2110,6 +2156,14 @@ header {
   .contact-faq-layout {
     grid-template-columns: minmax(0, 1fr);
   }
+  .contact-brief-section {
+    padding: 56px 20px;
+  }
+  .contact-brief-layout,
+  .contact-faq-layout {
+    gap: 28px;
+    padding: 0;
+  }
   .contact-service-card {
     min-height: 0;
     padding: 24px;
@@ -2587,6 +2641,54 @@ footer {
   color: #e2e2e2;
 }
 
+.portfolio-filter-empty-state {
+  width: min(calc(100% - 40px), 640px);
+  min-height: 220px;
+  margin: clamp(24px, 3vw, 40px) auto;
+  padding: clamp(28px, 4vw, 42px) 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  background: linear-gradient(145deg, #fffdf8, #f8f3e6);
+  border: 1px solid rgba(245, 180, 0, 0.4);
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.portfolio-filter-empty-state[hidden] {
+  display: none;
+}
+
+.portfolio-filter-empty-icon {
+  width: 68px;
+  height: 68px;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  color: #a97800;
+  background: rgba(245, 180, 0, 0.16);
+}
+
+.portfolio-filter-empty-icon svg {
+  width: 32px;
+  height: 32px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.portfolio-filter-empty-message {
+  color: #2a2a2a;
+  font-size: clamp(15px, 1.5vw, 18px);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
 .detailed-projects-description {
   padding: 10px clamp(20px, 2.9vw, 55px);
   width: 100%;
@@ -2670,7 +2772,7 @@ footer {
 .showcase-cards-container {
   width: 100%;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: clamp(20px, 2.9vw, 40px);
   margin: -20px 0px;
 }
@@ -3205,6 +3307,16 @@ footer {
 @media (max-width: 768px) {
   .filter-section-container {
     margin-top: 32px;
+  }
+  .floating-whatsapp-button {
+    right: 16px;
+    bottom: 16px;
+    width: 56px;
+    height: 56px;
+  }
+  .floating-whatsapp-button svg {
+    width: 30px;
+    height: 30px;
   }
   .web-projects-description {
     max-width: 100%;
@@ -4188,6 +4300,7 @@ body.gallery-lightbox-open {
   }
   .tech-icons-section {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
   }
   .related-container {
@@ -4198,9 +4311,14 @@ body.gallery-lightbox-open {
     font-size: 12px;
   }
   .description {
-    width: 100px;
+    width: auto;
+    min-width: 0;
     margin-top: 10px;
     font-size: 15px;
+    overflow-wrap: anywhere;
+  }
+  .challenge-detail-headline {
+    overflow-wrap: anywhere;
   }
 }
 
@@ -4930,7 +5048,7 @@ body.gallery-lightbox-open {
 }
 
 body {
-  min-width: 320px;
+  min-width: 0;
 }
 
 button,

@@ -38,3 +38,16 @@ if (navigationToggle && primaryNavigation) {
         }
     });
 }
+
+const whatsappButton = document.createElement('a');
+whatsappButton.id = 'floating-whatsapp-button';
+whatsappButton.className = 'floating-whatsapp-button';
+whatsappButton.href = 'https://wa.me/581164782619';
+whatsappButton.target = '_blank';
+whatsappButton.rel = 'noopener noreferrer';
+whatsappButton.setAttribute('aria-label', 'Contactar por WhatsApp');
+whatsappButton.title = 'Contactar por WhatsApp';
+whatsappButton.innerHTML = `
+    <img src="./assets/icons/whatsapp-01.png">
+`;
+document.body.append(whatsappButton);

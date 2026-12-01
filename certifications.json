@@ -31,20 +31,32 @@
             }
         },
         "details": {
-            "cover": "",
+            "cover": "./assets/certificates/introduccion-a-la-programacion-en-python.png",
             "gallery": [],
-            "duration_value": "",
-            "start_date": "",
-            "end_date": "",
-            "areas": [],
+            "duration_value": "4 meses",
+            "start_date": "Feb 2026",
+            "end_date": "Jun 2926",
+            "areas": [
+                {
+                    "icon": "./assets/icons/code.png",
+                    "es": {
+                        "title": "Iniciación en el lenguaje de programación",
+                        "description": "El curso trato las bases del lenguaje para los estudiantes que inician con desarrollo de lenguajes de programación y emplear esos conocimientos para el proyecto final del curso así como en desarrollo propios del alumno."
+                    },
+                    "en": {
+                        "title": "Introduction to programming languages",
+                        "description": "The course covers the fundamentals of the language for students who are beginning their journey into programming language development, enabling them to apply this knowledge to their final course project as well as to their own personal development projects."
+                    }
+                }
+            ],
             "i18n": {
                 "es": {
                     "headline": "",
                     "topics_title": "Temas tratados:",
                     "duration_label": "Duración:",
-                    "duration_description": "",
+                    "duration_description": "Las áreas tratadas durante la duración de este curso inicio con la estructura del lenguaje y la creación de código desde cero conociendo sus bases así como sus usos. Durante el curso se realizaron gran variedad de prácticas aplicando distintos sistemas para finalmente crear un sistema de gestión de stock, este sistema solo contenía la lógica no contenía una interfaz (todo el sistema se manejó a través de consola)",
                     "start_label": "Fecha inicio:",
-                    "end_label": "Fecha fin:",
+                    "end_label": "Fecha Fin:",
                     "end_fallback": "No disponible",
                     "area_label": "Área:"
                 },
@@ -522,20 +534,54 @@
             }
         },
         "details": {
-            "cover": "",
+            "cover": "./assets/certificates/job-roles-in-cloud.png",
             "gallery": [],
-            "duration_value": "",
-            "start_date": "",
-            "end_date": "",
-            "areas": [],
+            "duration_value": "6 horas",
+            "start_date": "Ago 2026",
+            "end_date": "Ago 2026",
+            "areas": [
+                {
+                    "icon": "./assets/icons/avatar.png",
+                    "es": {
+                        "title": "Comparar entornos.",
+                        "description": "Describir los roles laborales tradicionales en centros de datos locales (on-premises) y contrastar sus responsabilidades con las de un entorno en la nube."
+                    },
+                    "en": {
+                        "title": "Enviroment compare.",
+                        "description": "Describe traditional job roles in on-premises data centers and contrast their responsibilities with those in a cloud environment."
+                    }
+                },
+                {
+                    "icon": "./assets/icons/avatar.png",
+                    "es": {
+                        "title": "Entender la responsabilidad compartida.",
+                        "description": "Diferenciar claramente qué tareas de gestión y seguridad le corresponden al cliente y cuáles asume AWS."
+                    },
+                    "en": {
+                        "title": "Understanding shared responsibility.",
+                        "description": "Clearly distinguish which management and security tasks are the responsibility of the customer and which are assumed by AWS."
+                    }
+                },
+                {
+                    "icon": "./assets/icons/avatar.png",
+                    "es": {
+                        "title": "Explorar metodologías modernas.",
+                        "description": " Conocer conceptos como la Infraestructura como Código (IaC) y cómo evolucionan los puestos cuando se adopta un modelo de trabajo DevOps."
+                    },
+                    "en": {
+                        "title": "Explore modern methodologies.",
+                        "description": "Understanding concepts such as Infrastructure as Code (IaC) and how job roles evolve when a DevOps working model is adopted.."
+                    }
+                }
+            ],
             "i18n": {
                 "es": {
                     "headline": "",
                     "topics_title": "Temas tratados:",
                     "duration_label": "Duración:",
-                    "duration_description": "",
+                    "duration_description": "El curso Job Roles in the Cloud de Amazon Web Services es una capacitación introductoria diseñada para explicar cómo cambian y evolucionan los puestos de tecnología cuando una empresa migra de una infraestructura local (on-premises) a la nube",
                     "start_label": "Fecha inicio:",
-                    "end_label": "Fecha fin:",
+                    "end_label": "Fecha Fin:",
                     "end_fallback": "No disponible",
                     "area_label": "Área:"
                 },
@@ -680,7 +726,7 @@
         "id": 11,
         "section": "uxui",
         "project_tag": "UX/UI",
-        "institution_logo": "",
+        "institution_logo": "./assets/logos/plataforma-de-aprendizaje.png",
         "rating": "4/5",
         "title": "Introducción al diseño (UX)",
         "description": "Proyecto final correspondiente al cuarto cuatrimestre  de carrera de especializacion...",
@@ -708,18 +754,41 @@
             }
         },
         "details": {
-            "cover": "",
+            "cover": "./assets/certificates/ux-ui.png",
             "gallery": [],
-            "duration_value": "",
-            "start_date": "",
-            "end_date": "",
-            "areas": [],
+            "duration_value": "10 horas",
+            "start_date": "Sep 2025",
+            "end_date": "Sep 2025",
+            "areas": [
+                {
+                    "icon": "./assets/icons/ux-design.png",
+                    "es": {
+                        "title": "Metodologías de diseño.",
+                        "description": "Aborda los conceptos fundamentales de la experiencia de usuario y los procesos de trabajo centrados en las necesidades de las personas."
+                    },
+                    "en": {
+                        "title": "Design methodologies.",
+                        "description": "It addresses the fundamental concepts of user experience and work processes centered on people's needs."
+                    }
+                },
+                {
+                    "icon": "./assets/icons/benchmark.png",
+                    "es": {
+                        "title": "Benchmark.",
+                        "description": "Explica qué es el análisis comparativo o benchmarking y cómo aplicarlo para evaluar productos existentes e identificar oportunidades de mejora."
+                    },
+                    "en": {
+                        "title": "Benchmark.",
+                        "description": "Explain what comparative analysis—or benchmarking—is, and how to apply it to evaluate existing products and identify opportunities for improvement."
+                    }
+                }
+            ],
             "i18n": {
                 "es": {
                     "headline": "",
                     "topics_title": "Temas tratados:",
                     "duration_label": "Duración:",
-                    "duration_description": "",
+                    "duration_description": "El curso Introducción al diseño de experiencia de usuario (UX) de la Plataforma de Aprendizaje Virtual (del Gobierno de Argentina) es una capacitación gratuita de nivel inicial diseñada para enseñar cómo crear productos y servicios digitales intuitivos, accesibles y centrados en las personas.",
                     "start_label": "Fecha inicio:",
                     "end_label": "Fecha fin:",
                     "end_fallback": "No disponible",
@@ -770,18 +839,52 @@
             }
         },
         "details": {
-            "cover": "",
+            "cover": "./assets/certificates/english-pre-intermediate-1.png",
             "gallery": [],
-            "duration_value": "",
-            "start_date": "",
-            "end_date": "",
-            "areas": [],
+            "duration_value": "4 semanas",
+            "start_date": "May 2025",
+            "end_date": "Jun 2025",
+            "areas": [
+                {
+                    "icon": "./assets/icons/check.png",
+                    "es": {
+                        "title": "Enfoque práctico y laboral.",
+                        "description": "En Pre-Intermediate 1 dejas atrás las frases aisladas de supervivencia para empezar a describir experiencias pasadas, hacer planes futuros, expresar opiniones simples y desenvolverte en situaciones cotidianas o de atención al público. Además de inglés general, la plataforma ofrece módulos aplicados a rubros específicos como turismo, gastronomía, comercio, salud y seguridad."
+                    },
+                    "en": {
+                        "title": "Practical and career-oriented approach.",
+                        "description": "In Pre-Intermediate 1, you move beyond isolated survival phrases to begin describing past experiences, making future plans, expressing simple opinions, and navigating everyday situations or customer-facing roles. In addition to general English, the platform offers modules tailored to specific sectors, such as tourism, gastronomy, commerce, healthcare, and security."
+                    }
+                },
+                {
+                    "icon": "./assets/icons/check.png",
+                    "es": {
+                        "title": "Habilidades integradas.",
+                        "description": "Cada unidad combina ejercicios interactivos de comprensión auditiva (videos y audios), lectura, gramática, vocabulario y práctica de pronunciación con reconocimiento de voz."
+                    },
+                    "en": {
+                        "title": "Integrated skills.",
+                        "description": "Each unit combines interactive exercises for listening comprehension (videos and audio), reading, grammar, vocabulary, and pronunciation practice with voice recognition.Each unit combines interactive exercises for listening comprehension (videos and audio), reading, grammar, vocabulary, and pronunciation practice with voice recognition."
+                    }
+                },
+                {
+                    "icon": "./assets/icons/check.png",
+                    "es": {
+                        "title": "Evaluaciones y certificación.",
+                        "description": " Además de las prácticas periódicas y el examen inicial de nivelación, debes aprobar una evaluación intermedia (mid-term) y un examen final. Al aprobar el nivel, obtienes una certificación intermedia oficial emitida por el Ministerio de Educación porteño que te habilita a pasar a Pre-Intermediate 2."
+                    },
+                    "en": {
+                        "title": "Assessments and certification.",
+                        "description": "In addition to regular practice sessions and an initial placement test, you must pass a mid-term assessment and a final exam. Upon successfully completing the level, you will receive an official intermediate-level certificate issued by the Buenos Aires Ministry of Education, which qualifies you to advance to Pre-Intermediate 2."
+                    }
+                }
+            ],
             "i18n": {
                 "es": {
                     "headline": "",
                     "topics_title": "Temas tratados:",
                     "duration_label": "Duración:",
-                    "duration_description": "",
+                    "duration_description": "El nivel Pre-Intermediate 1 del programa Ciudad Bilingüe (impulsado por el Gobierno de la Ciudad de Buenos Aires) es el cuarto escalón dentro de su trayecto de 10 niveles de inglés. Equivale a un nivel A2+ del Marco Común Europeo de Referencia (MCER), funcionando como el puente entre el manejo básico del idioma y un dominio intermedio independiente.",
                     "start_label": "Fecha inicio:",
                     "end_label": "Fecha fin:",
                     "end_fallback": "No disponible",

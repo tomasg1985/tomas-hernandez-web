@@ -2,7 +2,7 @@
 [
     {
         "id": 1,
-        "section": "web",
+        "section": "ecommerce",
         "project_tag": "E-Commerce",
         "condition": "Nuevo",
         "rating": "4/5",
@@ -26,7 +26,7 @@
     },
     {
         "id": 2,
-        "section": "web",
+        "section": "ecommerce",
         "project_tag": "E-Commerce",
         "condition": "En espera",
         "rating": "4/5",
@@ -74,7 +74,7 @@
     },
     {
         "id": 5,
-        "section": "web",
+        "section": "landings",
         "project_tag": "Landing Page",
         "condition": "Nuevo",
         "rating": "4/5",
