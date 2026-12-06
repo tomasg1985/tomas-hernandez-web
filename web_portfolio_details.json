@@ -100,6 +100,31 @@
     {
         "id": 5,
         "section": "web",
+        "project_tag": "Sitio Web corporativo",
+        "title": "Leslie Basilio Inmobiliaria",
+        "description": "<p>Menelmec Solutions es una empresa argentina dedicada al montaje y desmontaje de instalaciones eléctricas para compañías del sector automotriz y otras locaciones de gran porte. Entre sus servicios también se encuentra el montaje de cabinas de pintura. <br><br>El proyecto consistió en crear un sitio web que presentara visualmente los servicios de la empresa y reuniera la información necesaria para que potenciales clientes pudieran conocerlos y solicitar más detalles. También se incluyeron fotografías reales de proyectos realizados, para mostrar el trabajo de la compañía a través de sus propias experiencias.</p>",
+        "challenge_title": "El Desafío",
+        "challenge_description": "<p>El sitio debía responder a los requerimientos establecidos en el briefing previo con el cliente. En un principio, la propuesta se planteó como una landing page enfocada en la captación de clientes. Durante el desarrollo, el alcance evolucionó y se decidió crear un sitio web completo que permitiera organizar la información y presentar con mayor amplitud los servicios y proyectos de la empresa.</p>",
+        "visual_title": "Desarrollo visual",
+        "visual_description": "<p>La propuesta se orientó a comunicar de forma visual los servicios de Menelmec Solutions y a facilitar el acceso a la información relacionada con su contratación. La incorporación de fotografías reales de los proyectos permitió acompañar la presentación de los servicios con imágenes del trabajo realizado por la empresa.</p>",
+        "tools_title": "Herramientas y proceso",
+        "tools_description": "<p>El sitio se desarrolló utilizando WordPress como gestor de contenidos. El proceso partió del briefing acordado con el cliente y evolucionó desde la idea inicial de una landing page hacia la creación de una web completa, con contenidos destinados a explicar los servicios, orientar las consultas y mostrar proyectos realizados.</p>",
+        "result_title": "Resultado",
+        "result_description": "<p>El resultado fue un sitio web completo para Menelmec Solutions, pensado para presentar sus servicios de montaje y desmontaje eléctrico, incluido el montaje de cabinas de pintura. La web reúne información para quienes desean solicitar los servicios de la empresa y fotografías reales de los proyectos realizados.</p>",
+        "view_project": "https://tomasg1985.github.io/leslie-basilio-real-state/",
+        "tech_tags": [
+            "HTML",
+            "CSS",
+            "JAVASCRIPT",
+            "SUPABASE",
+            "VERCEL"
+        ],
+        "banner_image": "./assets/banner-placeholder.svg",
+        "gallery_images": []
+    },
+    {
+        "id": 6,
+        "section": "web",
         "project_tag": "Landing Page",
         "title": "Maquinaria Centro",
         "description": "<p>Maquinaria Centro es una empresa argentina dedicada al alquiler de autoelevadores para otras empresas. El proyecto consistió en desarrollar una landing page para presentar sus servicios y destacar una maquinaria particular que la empresa había incorporado. Según la información compartida, ese equipo era único dentro del rubro. <br><br>La página se planteó para dar visibilidad a este diferencial dentro de la propuesta de la empresa. Así, además de presentar el servicio de alquiler de autoelevadores, el sitio pone el foco en la maquinaria que motivó uno de los requerimientos centrales del proyecto.</p>",
@@ -121,7 +146,7 @@
         "gallery_images": []
     },
     {
-        "id": 6,
+        "id": 7,
         "section": "software",
         "project_tag": "Software as a Service",
         "title": "Medical CMS",
@@ -148,7 +173,7 @@
         "gallery_images": []
     },
     {
-        "id": 7,
+        "id": 8,
         "section": "software",
         "project_tag": "Calculadora Data Center",
         "title": "PhysaFlow",
@@ -175,7 +200,7 @@
         "gallery_images": []
     },
     {
-        "id": 8,
+        "id": 9,
         "section": "software",
         "project_tag": "Gestión de transporte",
         "title": "NautiFlow",
@@ -203,7 +228,7 @@
         "gallery_images": []
     },
     {
-        "id": 9,
+        "id": 10,
         "section": "software",
         "project_tag": "Gestión de transporte",
         "title": "FitFlow",
@@ -223,7 +248,7 @@
         "gallery_images": []
     },
     {
-        "id": 10,
+        "id": 11,
         "section": "uxui",
         "project_tag": "Software as a Service",
         "title": "Medical CMS",
@@ -236,7 +261,7 @@
         "gallery_images": []
     },
     {
-        "id": 11,
+        "id": 12,
         "section": "ai",
         "project_tag": "Agentes IA",
         "title": "Agentes para agencia",

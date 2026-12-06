@@ -240,7 +240,7 @@ function showProjectCards(projects, section, showEmptyMessage) {
                 <div class="rate-condition-container">
                     <div class="condition-tag">
                         <p class="category">${localizedTag}</p>
-                        <p class="new-tag">${localizedCondition}</p>
+                        <p class="new-tag ${portfolioFilters.getConditionClass(localizedCondition)}">${localizedCondition}</p>
                     </div>
                     <div class="rating">
                         <p class="rating-stars">

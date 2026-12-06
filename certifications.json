@@ -105,7 +105,7 @@
             }
         },
         "details": {
-            "cover": "",
+            "cover": "./assets/certificates/front-end-js.png",
             "gallery": [],
             "duration_value": "",
             "start_date": "",
@@ -327,7 +327,7 @@
         "project_tag": "Agentes de IA",
         "institution_logo": "./assets/logos/icons8-oracle-logo-48.png",
         "rating": "4/5",
-        "title": "Agentes IA para Negocios",
+        "title": "ONE | AI Builder",
         "description": "Proyecto final correspondiente al cuarto cuatrimestre  de carrera de especializacion...",
         "published": "Publicado: Oct 2026",
         "in_progress": "false",
@@ -338,14 +338,14 @@
         "keywords": ["ia", "agentes ia", "inteligencia artificial", "negocios", "automatizacion", "oracle", "one", "empresa", "flujos de trabajo", "productividad", "prompts", "inmersion ia"],
         "i18n": {
             "es": {
-                "title": "Agentes IA para Negocios",
+                "title": "ONE | AI Builder",
                 "description": "Proyecto final correspondiente al cuarto cuatrimestre  de carrera de especializacion...",
                 "published": "Publicado: Oct 2026",
                 "tech_tags": ["INTELIGENCIA ARTIFICIAL"],
                 "keywords": ["ia", "agentes ia", "inteligencia artificial", "negocios", "automatizacion", "oracle", "one", "empresa", "flujos de trabajo", "productividad", "prompts", "inmersion ia"]
             },
             "en": {
-                "title": "AI Agents for Business",
+                "title": "ONE | AI Builder",
                 "description": "Final project for the fourth term of a specialization program...",
                 "published": "Published: Oct 2026",
                 "tech_tags": ["ARTIFICIAL INTELLIGENCE"],
@@ -446,7 +446,7 @@
         "project_tag": "Agentes de IA",
         "institution_logo": "./assets/logos/icons8-oracle-logo-48.png",
         "rating": "4/5",
-        "title": "ONE | AI Builder",
+        "title": "OCI | AI Foundations Associate",
         "description": "Proyecto final correspondiente al cuarto cuatrimestre  de carrera de especializacion...",
         "published": "Publicado: Oct 2026",
         "in_progress": "false",
@@ -457,14 +457,14 @@
         "keywords": ["ai builder", "one", "oracle", "ia", "inteligencia artificial", "prompts", "marketing", "finanzas", "emprendimientos", "herramientas ia", "generativa", "automatizacion"],
         "i18n": {
             "es": {
-                "title": "ONE | AI Builder",
+                "title": "OCI | AI Foundations Associate",
                 "description": "Proyecto final correspondiente al cuarto cuatrimestre  de carrera de especializacion...",
                 "published": "Publicado: Oct 2026",
                 "tech_tags": ["INTELIGENCIA ARTIFICIAL"],
                 "keywords": ["ai builder", "one", "oracle", "ia", "inteligencia artificial", "prompts", "marketing", "finanzas", "emprendimientos", "herramientas ia", "generativa", "automatizacion"]
             },
             "en": {
-                "title": "ONE | AI Builder",
+                "title": "OCI | AI Foundations Associate",
                 "description": "Final project for the fourth term of a specialization program...",
                 "published": "Published: Oct 2026",
                 "tech_tags": ["ARTIFICIAL INTELLIGENCE"],
@@ -472,18 +472,20 @@
             }
         },
         "details": {
-            "cover": "",
-            "gallery": [],
-            "duration_value": "",
-            "start_date": "",
-            "end_date": "",
+            "cover": "./assets/certificates/fundamentos-de-la-ia.png",
+            "gallery": [
+                "./assets/certificates/servicios-y-soluciones-de-ia.png"
+            ],
+            "duration_value": "2 semanas",
+            "start_date": "01 Dic 2026",
+            "end_date": "13 Dic 2026",
             "areas": [],
             "i18n": {
                 "es": {
                     "headline": "",
                     "topics_title": "Temas tratados:",
                     "duration_label": "Duración:",
-                    "duration_description": "",
+                    "duration_description": "Este programa abordo en sus dos areas el conocimiento previo para la obtención de la certificacion de la empresa Oracle y en la cual se abordaron todas las areas correspondientes al conocimiento interno de su plataforma de IA ademas de sus distintas herramientas para el uso tanto empresarial como para el uso particular.",
                     "start_label": "Fecha inicio:",
                     "end_label": "Fecha fin:",
                     "end_fallback": "No disponible",
@@ -493,7 +495,7 @@
                     "headline": "",
                     "topics_title": "Topics covered:",
                     "duration_label": "Duration:",
-                    "duration_description": "",
+                    "duration_description": "This program covers, across its two areas, the foundational knowledge required to obtain Oracle certification. It addresses all aspects related to the inner workings of the company’s AI platform, as well as its various tools designed for both enterprise and individual use.",
                     "start_label": "Start date:",
                     "end_label": "End date:",
                     "end_fallback": "Not available",

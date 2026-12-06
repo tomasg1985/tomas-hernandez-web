@@ -74,6 +74,22 @@
     },
     {
         "id": 5,
+        "section": "web",
+        "project_tag": "Sitio Web corporativo",
+        "condition": "En proceso",
+        "rating": "4/5",
+        "title": "Leslie Basilio Inmobiliaria",
+        "description": "Plataforma de comercio electrónico enfocada a la venta y distribución de textos...",
+        "published": "Publicado: 4 Oct 2025",
+        "in_progress": "false",
+        "last_updated": "Actualizado: --",
+        "update_note": "Actualizado ...",
+        "view_project": "https://tomasg1985.github.io/leslie-basilio-real-state/",
+        "tech_tags": ["WORDPRESS", "ELEMENTOR"],
+        "keywords": ["sitio web", "inmobiliaria"]
+    },
+    {
+        "id": 6,
         "section": "landings",
         "project_tag": "Landing Page",
         "condition": "Nuevo",
@@ -89,7 +105,7 @@
         "keywords": ["ecommerce", "educacion"]
     },
     {
-        "id": 6,
+        "id": 7,
         "section": "software",
         "project_tag": "Software as a Service",
         "condition": "En Proceso",
@@ -105,7 +121,7 @@
         "keywords": ["software", "health", "medical", "software as a service", "saas"]
     },
     {
-        "id": 7,
+        "id": 8,
         "section": "software",
         "project_tag": "Calculo Data Center",
         "condition": "Nuevo",
@@ -121,7 +137,7 @@
         "keywords": ["software", "data center", "lead management", "empresas", "centros de datos"]
     },
     {
-        "id": 8,
+        "id": 9,
         "section": "software",
         "project_tag": "Gestión de transporte",
         "condition": "No iniciado",
@@ -137,7 +153,7 @@
         "keywords": ["software", "gestion de transportistas", "lancheros", "transporte", "centros de datos"]
     },
     {
-        "id": 9,
+        "id": 10,
         "section": "software",
         "project_tag": "Gestión de transporte",
         "condition": "No iniciado",
@@ -153,7 +169,7 @@
         "keywords": ["software", "gestion de transportistas", "lancheros", "transporte", "centros de datos"]
     },
     {
-        "id": 10,
+        "id": 11,
         "section": "uxui",
         "project_tag": "Software as a Service",
         "condition": "No iniciado",
@@ -169,7 +185,7 @@
         "keywords": ["software", "health", "medical", "software as a service", "saas", "uxui", "figma", "app"]
     },
     {
-        "id": 11,
+        "id": 12,
         "section": "ai",
         "project_tag": "Agentes IA",
         "condition": "En Proceso",

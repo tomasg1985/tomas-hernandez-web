@@ -9,6 +9,21 @@
             .trim();
     }
 
+    function getConditionClass(condition) {
+        const conditionClasses = {
+            nuevo: 'is-new',
+            new: 'is-new',
+            'en proceso': 'is-in-progress',
+            'in progress': 'is-in-progress',
+            'no iniciado': 'is-not-started',
+            'not started': 'is-not-started',
+            'en espera': 'is-on-hold',
+            'on hold': 'is-on-hold'
+        };
+
+        return conditionClasses[normalize(condition)] || '';
+    }
+
     function getRating(project, rating) {
         if (Number.isFinite(rating)) {
             return rating;
@@ -159,6 +174,7 @@
     }
 
     global.portfolioFilters = Object.freeze({
+        getConditionClass,
         matches,
         normalize,
         populateTechnologyOptions,
