@@ -4,13 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio Profesional - Sobre mi</title>
-    <link rel="stylesheet" href="style.css?v=20261202-theme">
+    <link rel="stylesheet" href="style.css?v=20261210-loader">
     <link rel="stylesheet" href="https://googleapis.com">
+    <script src="site-loader.js?v=20261210" defer></script>
     <script src="i18n.js" defer></script>
     <script src="navigation.js" defer></script>
     <script src="about.js" defer></script>
 </head>
-<body class="about-page">
+<body class="about-page" aria-busy="true">
+    <div id="site-loader" role="status" aria-label="Cargando sitio">
+        <span class="site-loader-spinner" aria-hidden="true"></span>
+        <span class="site-loader-label">Cargando experiencia</span>
+    </div>
     
     <nav class="navbar-main">
         <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">

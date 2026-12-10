@@ -5633,6 +5633,60 @@ html[data-theme="dark"] {
   color-scheme: dark;
 }
 
+/* Site-wide loading screen */
+#site-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 18px;
+  background: #111;
+  color: #fff;
+  opacity: 1;
+  transition: opacity 350ms ease, visibility 350ms ease;
+}
+
+#site-loader.is-hidden {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.site-loader-spinner {
+  width: 48px;
+  height: 48px;
+  border: 3px solid rgba(245, 180, 0, 0.25);
+  border-top-color: #f5b400;
+  border-radius: 50%;
+  animation: site-loader-spin 800ms linear infinite;
+}
+
+.site-loader-label {
+  color: #f5b400;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+@keyframes site-loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-loader-spinner {
+    animation: none;
+  }
+
+  #site-loader {
+    transition-duration: 0.01ms;
+  }
+}
+
 html[data-theme="dark"] body {
   background: #111827;
   color: #f4f6fa;
