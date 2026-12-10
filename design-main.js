@@ -2,6 +2,7 @@ const projectSections = {
     motion: document.getElementById('motion-graphics-projects'),
     video: document.getElementById('video-projects'),
     branding: document.getElementById('branding-projects'),
+    editorial: document.getElementById('editorial-projects'),
     social: document.getElementById('social'),
     packaging: document.getElementById('packaging-projects')
 };
@@ -35,6 +36,13 @@ function getLocalizedValue(item, field, fallback = '') {
         item?.i18n?.es?.[field] ??
         fallback
     );
+}
+
+function shouldShowCondition(project) {
+    const visibility = project?.show_condition;
+    if (visibility === undefined || visibility === null) return true;
+    return visibility === true
+        || (typeof visibility === 'string' && visibility.toLowerCase() === 'true');
 }
 
 function initializeProjectSectionReveal() {
@@ -215,6 +223,9 @@ function showProjectCards(projects, section, showEmptyMessage) {
                 const localCountLabel = `${ratingCount} ${ratingScope}${pluralSuffix}`;
                 const localizedTag = getLocalizedValue(project, 'project_tag');
                 const localizedCondition = getLocalizedValue(project, 'condition');
+                const conditionHtml = shouldShowCondition(project)
+                    ? `<p class="new-tag ${portfolioFilters.getConditionClass(localizedCondition)}">${localizedCondition}</p>`
+                    : '';
                 const localizedTitle = getLocalizedValue(project, 'title');
                 const localizedDescription = getLocalizedValue(project, 'description');
                 const localizedPublished = getLocalizedValue(project, 'published');
@@ -240,7 +251,7 @@ function showProjectCards(projects, section, showEmptyMessage) {
                 <div class="rate-condition-container">
                     <div class="condition-tag">
                         <p class="category">${localizedTag}</p>
-                        <p class="new-tag ${portfolioFilters.getConditionClass(localizedCondition)}">${localizedCondition}</p>
+                        ${conditionHtml}
                     </div>
                     <div class="rating">
                         <p class="rating-stars">

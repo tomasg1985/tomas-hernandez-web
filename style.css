@@ -1293,6 +1293,7 @@ header {
 }
 
 .certrificate-technical-review{
+  width: 1000px;
   margin: auto;
   padding: 40px;
 }
@@ -1481,6 +1482,30 @@ header {
   display: block;
 }
 
+.certificate-image-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.certificate-image-button:focus-visible,
+.certificate-thumb-button:focus-visible {
+  outline: 3px solid #f5b400;
+  outline-offset: 3px;
+}
+
+.certificate-thumb-button {
+  width: 100px;
+  height: 70px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
 .certificate-arrow {
   position: absolute;
   top: 50%;
@@ -1554,6 +1579,10 @@ header {
 .gallery-thumb.is-active {
   outline: 3px solid #f5b400;
   outline-offset: 2px;
+}
+
+.gallery-lightbox button[hidden] {
+  display: none;
 }
 
 /* =========================================================

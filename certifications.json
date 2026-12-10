@@ -80,7 +80,7 @@
         "institution_logo": "./assets/logos/talento-tech-01.png",
         "rating": "4/5",
         "title": "Front-End JS",
-        "description": "Proyecto final correspondiente al cuarto cuatrimestre  de carrera de especializacion...",
+        "description": "Primer aproximación a HTML, CSS y JavaScript endode se pudo aprender para aquellos sin conocimiento su sintaxis y casos de uso culminando en un proyecto final en donde se empleo el uso de API para la carga de productos para una tienda e-commerce completamente funcional con la implementacion de carrito de compras filtros de productos, entre otros.",
         "published": "Publicado: Dic 2026",
         "in_progress": "false",
         "last_updated": "Actualizado: --",
@@ -91,14 +91,14 @@
         "i18n": {
             "es": {
                 "title": "Front-End JS",
-                "description": "Proyecto final correspondiente al cuarto cuatrimestre  de carrera de especializacion...",
+                "description": "Primer aproximación a HTML, CSS y JavaScript endode se pudo aprender para aquellos sin conocimiento su sintaxis y casos de uso culminando en un proyecto final en donde se empleo el uso de API para la carga de productos para una tienda e-commerce completamente funcional con la implementacion de carrito de compras filtros de productos, entre otros.",
                 "published": "Publicado: Dic 2026",
                 "tech_tags": ["HTML", "CSS", "JAVASCRIPT"],
                 "keywords": ["frontend", "front end", "javascript", "js", "html", "html5", "css", "css3", "web", "desarrollo web", "e-commerce", "tienda online", "programacion web", "certificacion", "talento tech"]
             },
             "en": {
                 "title": "Front-End JS",
-                "description": "Final project for the fourth term of a specialization program...",
+                "description": "An introductory exploration of HTML, CSS, and JavaScript—designed for those with no prior knowledge—covering syntax and use cases, and culminating in a final project that utilized an API to load products for a fully functional e-commerce store, complete with features such as a shopping cart and product filters.",
                 "published": "Published: Dic 2026",
                 "tech_tags": ["HTML", "CSS", "JAVASCRIPT"],
                 "keywords": ["frontend", "front-end", "javascript", "js", "html", "html5", "css", "css3", "web", "web development", "e-commerce", "online store", "web coding", "certification", "talento tech"]
@@ -107,16 +107,28 @@
         "details": {
             "cover": "./assets/certificates/front-end-js.png",
             "gallery": [],
-            "duration_value": "",
-            "start_date": "",
-            "end_date": "",
-            "areas": [],
+            "duration_value": "4 meses",
+            "start_date": "Ago 2026",
+            "end_date": "Dic 2026",
+            "areas": [
+                {
+                    "icon": "./assets/icons/code.png",
+                    "es": {
+                        "title": "Introduccion a la sintaxis del lenguaje",
+                        "description": "Esta experiencia representó mi primera aproximación integral al desarrollo web frontend, abarcando los fundamentos esenciales de HTML5, CSS3 y JavaScript. El programa estuvo diseñado para construir una base sólida desde cero, permitiendo dominar tanto la sintaxis de cada tecnología como sus casos de uso prácticos en la creación de interfaces web modernas, semánticas y adaptables (responsive)."
+                    },
+                    "en": {
+                        "title": "Introduction to language syntax",
+                        "description": "This experience served as my first comprehensive introduction to frontend web development, covering the essential fundamentals of HTML5, CSS3, and JavaScript. The program was designed to build a solid foundation from the ground up, enabling mastery of both the syntax of each technology and its practical applications in creating modern, semantic, and responsive web interfaces."
+                    }
+                }
+            ],
             "i18n": {
                 "es": {
                     "headline": "",
                     "topics_title": "Temas tratados:",
                     "duration_label": "Duración:",
-                    "duration_description": "",
+                    "duration_description": "Primer aproximación a HTML, CSS y JavaScript endode se pudo aprender para aquellos sin conocimiento su sintaxis y casos de uso culminando en un proyecto final en donde se empleo el uso de API para la carga de productos para una tienda e-commerce completamente funcional con la implementacion de carrito de compras filtros de productos, entre otros.",
                     "start_label": "Fecha inicio:",
                     "end_label": "Fecha fin:",
                     "end_fallback": "No disponible",
@@ -126,7 +138,7 @@
                     "headline": "",
                     "topics_title": "Topics covered:",
                     "duration_label": "Duration:",
-                    "duration_description": "",
+                    "duration_description": "An introductory exploration of HTML, CSS, and JavaScript—designed for those with no prior knowledge—covering syntax and use cases, and culminating in a final project that utilized an API to load products for a fully functional e-commerce store, complete with features such as a shopping cart and product filters.",
                     "start_label": "Start date:",
                     "end_label": "End date:",
                     "end_fallback": "Not available",
@@ -447,7 +459,7 @@
         "institution_logo": "./assets/logos/icons8-oracle-logo-48.png",
         "rating": "4/5",
         "title": "OCI | AI Foundations Associate",
-        "description": "Proyecto final correspondiente al cuarto cuatrimestre  de carrera de especializacion...",
+        "description": "Programa educativo en en el que se abordaron los fundamentos de la ia en donde se abordaron temas como machine learnin, y deeplearnin entre otros.",
         "published": "Publicado: Oct 2026",
         "in_progress": "false",
         "last_updated": "Actualizado: --",
@@ -458,34 +470,47 @@
         "i18n": {
             "es": {
                 "title": "OCI | AI Foundations Associate",
-                "description": "Proyecto final correspondiente al cuarto cuatrimestre  de carrera de especializacion...",
+                "description": "Programa educativo en en el que se abordaron los fundamentos de la ia en donde se abordaron temas como machine learnin, y deeplearnin entre otros...",
                 "published": "Publicado: Oct 2026",
                 "tech_tags": ["INTELIGENCIA ARTIFICIAL"],
                 "keywords": ["ai builder", "one", "oracle", "ia", "inteligencia artificial", "prompts", "marketing", "finanzas", "emprendimientos", "herramientas ia", "generativa", "automatizacion"]
             },
             "en": {
                 "title": "OCI | AI Foundations Associate",
-                "description": "Final project for the fourth term of a specialization program...",
+                "description": "An educational program that covered the fundamentals of AI, addressing topics such as machine learning and deep learning, among others...",
                 "published": "Published: Oct 2026",
                 "tech_tags": ["ARTIFICIAL INTELLIGENCE"],
                 "keywords": ["ai builder", "one", "oracle", "ai", "artificial intelligence", "prompts", "marketing", "finance", "entrepreneurship", "ai tools", "generative ai", "automation"]
             }
         },
         "details": {
-            "cover": "./assets/certificates/fundamentos-de-la-ia.png",
+            "cover": "./assets/certificates/oracle-certified-foundation-associate.png",
             "gallery": [
+                "./assets/certificates/fundamentos-de-la-ia.png",
                 "./assets/certificates/servicios-y-soluciones-de-ia.png"
             ],
-            "duration_value": "2 semanas",
+            "duration_value": "1 semana",
             "start_date": "01 Dic 2026",
-            "end_date": "13 Dic 2026",
-            "areas": [],
+            "end_date": "09 Dic 2026",
+            "areas": [
+                {
+                    "icon": "./assets/icons/ai-assistant.png",
+                    "es": {
+                        "title": "Usos de los diferentes servicios de IA de la plataforma",
+                        "description": "Se realizaron practicas de los diferentes servicios que ofrece la plataforma. Servicios dedicados a voz, texto imágenes entre otros le sirve a sus usuarios poder realizar tareas complejas en corto tiempo."
+                    },
+                    "en": {
+                        "title": "Uses of the platform's various AI services",
+                        "description": "Practical exercises were conducted using the various services offered by the platform. These services—covering areas such as voice, text, and images—enable users to complete complex tasks in a short amount of time."
+                    }
+                }
+            ],
             "i18n": {
                 "es": {
                     "headline": "",
                     "topics_title": "Temas tratados:",
                     "duration_label": "Duración:",
-                    "duration_description": "Este programa abordo en sus dos areas el conocimiento previo para la obtención de la certificacion de la empresa Oracle y en la cual se abordaron todas las areas correspondientes al conocimiento interno de su plataforma de IA ademas de sus distintas herramientas para el uso tanto empresarial como para el uso particular.",
+                    "duration_description": "Este programa educativo abordó temas relacionados con machine learnig y deep learning entre otros en donde ademas se analizo como se efectuan las tareas relacionadas con sus distintos servicios dentro de su plataforma en donde además se efectuaron practicas en reconocimiento de imégenes, texto y audio. ademas:",
                     "start_label": "Fecha inicio:",
                     "end_label": "Fecha fin:",
                     "end_fallback": "No disponible",
@@ -495,7 +520,7 @@
                     "headline": "",
                     "topics_title": "Topics covered:",
                     "duration_label": "Duration:",
-                    "duration_description": "This program covers, across its two areas, the foundational knowledge required to obtain Oracle certification. It addresses all aspects related to the inner workings of the company’s AI platform, as well as its various tools designed for both enterprise and individual use.",
+                    "duration_description": "This educational program covered topics related to machine learning and deep learning, among others. It also examined how tasks associated with various services are carried out within the platform, and included practical exercises in image, text, and audio recognition. Furthermore:",
                     "start_label": "Start date:",
                     "end_label": "End date:",
                     "end_fallback": "Not available",

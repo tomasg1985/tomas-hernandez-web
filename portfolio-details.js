@@ -640,7 +640,7 @@ async function loadProjectDetails() {
         }
 
         const portfolioProject = portfolioProjects.find(item =>
-            Number(item.id) === selectedProjectId && item.section === project.section
+            Number(item.id) === selectedProjectId
         );
         if (!portfolioProject) {
             throw new Error(`No se encontró el proyecto relacionado en ${portfolioDataFile}.`);

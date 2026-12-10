@@ -60,8 +60,11 @@ function renderCertificationDetails(certification) {
                     <button class="certificate-arrow certificate-arrow-prev" type="button" aria-label="Imagen anterior">
                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
                     </button>` : ''}
-                <img class="main-certificate" id="main-certificate-image"
-                    src="${escapeHTML(images[0])}" alt="${escapeHTML(title)}">
+                <button class="certificate-image-button" type="button"
+                        aria-label="Ampliar ${escapeHTML(title)}, imagen 1">
+                    <img class="main-certificate" id="main-certificate-image"
+                        src="${escapeHTML(images[0])}" alt="${escapeHTML(title)}">
+                </button>
                 ${images.length > 1 ? `
                     <button class="certificate-arrow certificate-arrow-next" type="button" aria-label="Imagen siguiente">
                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
@@ -76,13 +79,30 @@ function renderCertificationDetails(certification) {
                     `).join('')}
                 </div>` : ''}
             ${hasGallery ? `
-            <div class="gallery-showcase">
-                ${images.map((src, i) => `
-                    <img class="main-certificate gallery-thumb${i === 0 ? ' is-active' : ''}"
-                        data-index="${i}" src="${escapeHTML(src)}"
-                        alt="${escapeHTML(title)} ${i + 1}" loading="lazy">
-                `).join('')}
-            </div>`:''}
+                <div class="gallery-showcase">
+                    ${images.map((src, i) => `
+                        <button class="certificate-thumb-button" type="button" data-index="${i}"
+                                aria-label="Ampliar ${escapeHTML(title)}, imagen ${i + 1}">
+                            <img class="main-certificate gallery-thumb${i === 0 ? ' is-active' : ''}"
+                                src="${escapeHTML(src)}" alt="${escapeHTML(title)} ${i + 1}" loading="lazy">
+                        </button>
+                    `).join('')}
+                </div>` : ''}
+            <div class="gallery-lightbox" hidden>
+                <div class="gallery-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Vista ampliada del certificado">
+                    <button class="gallery-lightbox-close" type="button" aria-label="Cerrar vista ampliada">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+                    </button>
+                    <button class="gallery-lightbox-arrow gallery-lightbox-prev" type="button" aria-label="Imagen anterior">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+                    </button>
+                    <img class="gallery-lightbox-image" src="" alt="">
+                    <button class="gallery-lightbox-arrow gallery-lightbox-next" type="button" aria-label="Imagen siguiente">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                    <p class="gallery-lightbox-counter" aria-live="polite"></p>
+                </div>
+            </div>
         </div>
 
         <div class="certrificate-technical-review">
@@ -117,19 +137,55 @@ function renderCertificationDetails(certification) {
         </div>
     `;
 
-    // Click en una miniatura -> la muestra como imagen principal
+    // Sincroniza las imágenes principales, miniaturas y el lightbox.
     let currentIndex = 0;
     const mainImage = document.getElementById('main-certificate-image');
     const dots = detailsContent.querySelectorAll('.certificate-dot');
     const thumbs = detailsContent.querySelectorAll('.gallery-thumb');
+    const mainImageButton = detailsContent.querySelector('.certificate-image-button');
+    const thumbButtons = detailsContent.querySelectorAll('.certificate-thumb-button');
+    const lightbox = detailsContent.querySelector('.gallery-lightbox');
+    const lightboxImage = lightbox.querySelector('.gallery-lightbox-image');
+    const lightboxCounter = lightbox.querySelector('.gallery-lightbox-counter');
+    const closeButton = lightbox.querySelector('.gallery-lightbox-close');
+    const previousButton = lightbox.querySelector('.gallery-lightbox-prev');
+    const nextButton = lightbox.querySelector('.gallery-lightbox-next');
+    let lightboxIndex = 0;
+    let previousFocus = null;
 
     function showImage(index) {
         currentIndex = (index + images.length) % images.length; // vuelve al inicio/final
         mainImage.src = images[currentIndex];
         mainImage.alt = `${title} ${currentIndex + 1}`;
+        mainImageButton.setAttribute('aria-label', `Ampliar ${title}, imagen ${currentIndex + 1}`);
 
         dots.forEach((dot, i) => dot.classList.toggle('is-active', i === currentIndex));
         thumbs.forEach((thumb, i) => thumb.classList.toggle('is-active', i === currentIndex));
+    }
+
+    function showLightboxImage(index) {
+        lightboxIndex = (index + images.length) % images.length;
+        showImage(lightboxIndex);
+        lightboxImage.src = images[lightboxIndex];
+        lightboxImage.alt = `${title} ${lightboxIndex + 1}`;
+        lightboxCounter.textContent = `${lightboxIndex + 1} / ${images.length}`;
+        previousButton.hidden = images.length < 2;
+        nextButton.hidden = images.length < 2;
+    }
+
+    function openLightbox(index, trigger) {
+        previousFocus = trigger;
+        showLightboxImage(index);
+        lightbox.hidden = false;
+        document.body.classList.add('gallery-lightbox-open');
+        closeButton.focus();
+    }
+
+    function closeLightbox() {
+        lightbox.hidden = true;
+        document.body.classList.remove('gallery-lightbox-open');
+        lightboxImage.src = '';
+        previousFocus?.focus();
     }
 
     detailsContent.querySelector('.certificate-arrow-prev')
@@ -138,7 +194,25 @@ function renderCertificationDetails(certification) {
         ?.addEventListener('click', () => showImage(currentIndex + 1));
 
     dots.forEach(dot => dot.addEventListener('click', () => showImage(Number(dot.dataset.index))));
-    thumbs.forEach(thumb => thumb.addEventListener('click', () => showImage(Number(thumb.dataset.index))));
+    mainImageButton.addEventListener('click', () => openLightbox(currentIndex, mainImageButton));
+    thumbButtons.forEach(button => button.addEventListener('click', () => {
+        openLightbox(Number(button.dataset.index), button);
+    }));
+    closeButton.addEventListener('click', closeLightbox);
+    previousButton.addEventListener('click', () => showLightboxImage(lightboxIndex - 1));
+    nextButton.addEventListener('click', () => showLightboxImage(lightboxIndex + 1));
+    lightbox.addEventListener('click', event => {
+        if (event.target === lightbox) closeLightbox();
+    });
+    lightbox.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+            closeLightbox();
+        } else if (event.key === 'ArrowLeft') {
+            showLightboxImage(lightboxIndex - 1);
+        } else if (event.key === 'ArrowRight') {
+            showLightboxImage(lightboxIndex + 1);
+        }
+    });
 }
 
 /* ---------- Carga de datos ---------- */
