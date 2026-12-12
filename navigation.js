@@ -14,6 +14,9 @@ function getInitialTheme() {
 
 function applyTheme(theme) {
     document.documentElement.dataset.theme = theme;
+    document.querySelectorAll(".logo-header[data-logo-light][data-logo-dark]").forEach((logo) => {
+        logo.src = theme === "dark" ? logo.dataset.logoDark : logo.dataset.logoLight;
+    });
     document.querySelectorAll("[data-theme-button]").forEach((button) => {
         const isDark = theme === "dark";
         button.setAttribute("aria-pressed", String(isDark));

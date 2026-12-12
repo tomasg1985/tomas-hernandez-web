@@ -29,8 +29,24 @@ header {
   background-image: url(assets/responsive/hero-image/hero-principal/large-desktop-1400px/hero-image-1920-px-desktop-300dpi-con-texto.jpg);
 }
 
+.logo-header-link {
+  display: block;
+  flex: 0 1 260px;
+  margin-left: 25px;
+  line-height: 0;
+}
+
+img.logo-header {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+}
+
 .navbar-main {
   width: 100%;
+  display: flex;
+  align-items: center;
 }
 
 .nav-toggle {
@@ -38,7 +54,9 @@ header {
 }
 
 .nav-list {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
+  width: auto;
   padding: 25px;
   display: flex;
   justify-content: flex-end;
@@ -169,6 +187,15 @@ header {
 
 /* Header responsive */
 @media (max-width: 992px) {
+  .logo-header-link {
+    position: fixed;
+    top: 16px;
+    left: 20px;
+    z-index: 52;
+    width: min(42vw, 190px);
+    margin: 0;
+  }
+
   .dual-button-container {
     padding: 40px 24px;
     gap: 16px;
@@ -1129,7 +1156,7 @@ header {
   overflow: hidden;
   color: #fff;
   background: #1c1c1c;
-  border: 1px solid rgba(255, 255, 255, .12);
+  border: 1px solid #ffffff1f;
   border-radius: 12px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
   transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
@@ -2407,7 +2434,9 @@ footer {
    Navbar subpáginas
    ========================================================= */
 .portfolio-nav-list {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
+  width: auto;
   padding: 25px;
   display: flex;
   justify-content: flex-end;
