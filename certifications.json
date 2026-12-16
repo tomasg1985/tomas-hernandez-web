@@ -14,6 +14,7 @@
         "view_project": "#",
         "tech_tags": ["PYTHON"],
         "keywords": ["python", "programacion", "lenguaje de programacion", "desarrollo", "backend", "codigo", "scripting", "certificacion", "curso", "talento tech"],
+        "banner_image": "./assets/banners/ondas.png",
         "i18n": {
             "es": {
                 "title": "Programación con Python",
@@ -88,6 +89,7 @@
         "view_project": "#",
         "tech_tags": ["HTML", "CSS", "JAVASCRIPT"],
         "keywords": ["frontend", "front end", "javascript", "js", "html", "html5", "css", "css3", "web", "desarrollo web", "e-commerce", "tienda online", "programacion web", "certificacion", "talento tech"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "Front-End JS",
@@ -162,6 +164,7 @@
         "view_project": "#",
         "tech_tags": ["REACTJS", "JSX", "VITE"],
         "keywords": ["react", "react js", "reactjs", "javascript", "js", "jsx", "vite", "frontend", "front end", "spa", "componentes", "desarrollo web", "ui", "certificacion", "talento tech"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "React JS",
@@ -224,6 +227,7 @@
         "view_project": "#",
         "tech_tags": ["JAVA"],
         "keywords": ["java", "backend", "back end", "programacion orientada a objetos", "poo", "api", "servidor", "lenguaje de programacion", "desarrollo backend", "certificacion", "talento tech"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "Backend / Java",
@@ -286,6 +290,7 @@
         "view_project": "#",
         "tech_tags": ["NODE JS"],
         "keywords": ["node", "node js", "nodejs", "javascript", "js", "backend", "back end", "express", "api rest", "servidor", "desarrollo backend", "certificacion", "talento tech"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "Backend / Node JS",
@@ -348,6 +353,7 @@
         "view_project": "#",
         "tech_tags": ["INTELIGENCIA ARTIFICIAL"],
         "keywords": ["ia", "agentes ia", "inteligencia artificial", "negocios", "automatizacion", "oracle", "one", "empresa", "flujos de trabajo", "productividad", "prompts", "inmersion ia"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "ONE | AI Builder",
@@ -467,6 +473,7 @@
         "view_project": "#",
         "tech_tags": ["INTELIGENCIA ARTIFICIAL"],
         "keywords": ["ai builder", "one", "oracle", "ia", "inteligencia artificial", "prompts", "marketing", "finanzas", "emprendimientos", "herramientas ia", "generativa", "automatizacion"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "OCI | AI Foundations Associate",
@@ -544,6 +551,7 @@
         "view_project": "#",
         "tech_tags": ["COMPUTACIÓN EN LA NUBE"],
         "keywords": ["aws", "amazon web services", "cloud", "nube", "computacion en la nube", "roles en la nube", "cloud computing", "infraestructura", "certificacion aws", "trabajo en la nube"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "Roles laborales en la nube",
@@ -640,6 +648,7 @@
         "view_project": "#",
         "tech_tags": ["COMPUTACIÓN EN LA NUBE"],
         "keywords": ["aws", "cloud ops", "operaciones en la nube", "amazon web services", "devops", "cloud computing", "infraestructura", "orquestacion", "monitoreo", "servidores"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "AWS Cloud Ops",
@@ -702,6 +711,7 @@
         "view_project": "#",
         "tech_tags": ["INTELIGENCIA ARTIFICIAL"],
         "keywords": ["aws ia", "aws ai", "ia practitioner", "ai practitioner", "amazon web services", "inteligencia artificial", "ia generativa", "machine learning", "certificacion aws", "cloud ai"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "AWS IA Practitioner",
@@ -764,6 +774,7 @@
         "view_project": "#",
         "tech_tags": ["UX/UI"],
         "keywords": ["ux", "ui", "ux/ui", "experiencia de usuario", "interfaz de usuario", "diseño web", "apps", "figma", "wireframes", "prototipado", "design system", "sistemas de diseño"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "Introducción al diseño (UX)",
@@ -849,6 +860,7 @@
         "view_project": "#",
         "tech_tags": ["INGLES"],
         "keywords": ["ingles", "english", "idiomas", "pre intermediate", "pre-intermedio", "bilingue", "conversacion", "empleabilidad", "ingles tecnico", "certificacion"],
+        "banner_image": "./assets/banner-placeholder.svg",
         "i18n": {
             "es": {
                 "title": "Inglés Pre-Intermedio 1",

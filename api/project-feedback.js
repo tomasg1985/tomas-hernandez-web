@@ -1,3 +1,5 @@
+const { neon } = require('@neondatabase/serverless');
+
 const allowedTypes = new Set(['web', 'design']);
 const visitorIdPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
@@ -26,37 +28,52 @@ function validateIdentity(type, section, projectId, visitorId) {
         && visitorIdPattern.test(visitorId);
 }
 
-async function supabaseRequest(path, secretKey, options = {}) {
-    const baseUrl = process.env.SUPABASE_URL?.replace(/\/$/, '');
-    if (!baseUrl) throw new Error('Falta configurar SUPABASE_URL.');
-
-    const response = await fetch(`${baseUrl}/rest/v1/${path}`, {
-        ...options,
-        headers: {
-            apikey: secretKey,
-            Authorization: `Bearer ${secretKey}`,
-            'Content-Type': 'application/json',
-            ...options.headers
-        }
-    });
-
-    if (!response.ok) {
-        const detail = await response.text();
-        throw new Error(`Supabase respondió ${response.status}: ${detail.slice(0, 400)}`);
-    }
-
-    const responseBody = await response.text();
-    return responseBody ? JSON.parse(responseBody) : null;
-}
-
-async function getProjectFeedback(type, visitorId, secretKey) {
-    return supabaseRequest('rpc/get_project_feedback', secretKey, {
-        method: 'POST',
-        body: JSON.stringify({
-            p_project_type: type,
-            p_visitor_id: visitorId
-        })
-    });
+async function getProjectFeedback(sql, type, visitorId) {
+    return sql`
+        with project_keys as (
+            select project_section, project_id
+            from public.project_ratings
+            where project_type = ${type}
+            union
+            select project_section, project_id
+            from public.project_likes
+            where project_type = ${type}
+        ), rating_summary as (
+            select
+                project_section,
+                project_id,
+                round(avg(rating)::numeric, 1) as average_rating,
+                count(*) as rating_count,
+                max(rating) filter (where visitor_id = ${visitorId}::uuid) as visitor_rating
+            from public.project_ratings
+            where project_type = ${type}
+            group by project_section, project_id
+        ), like_summary as (
+            select
+                project_section,
+                project_id,
+                count(*) filter (where liked) as like_count,
+                coalesce(bool_or(liked) filter (where visitor_id = ${visitorId}::uuid), false) as visitor_liked
+            from public.project_likes
+            where project_type = ${type}
+            group by project_section, project_id
+        )
+        select
+            keys.project_section,
+            keys.project_id,
+            ratings.average_rating,
+            coalesce(ratings.rating_count, 0) as rating_count,
+            coalesce(likes.like_count, 0) as like_count,
+            ratings.visitor_rating,
+            coalesce(likes.visitor_liked, false) as visitor_liked
+        from project_keys as keys
+        left join rating_summary as ratings
+            on ratings.project_section = keys.project_section
+            and ratings.project_id = keys.project_id
+        left join like_summary as likes
+            on likes.project_section = keys.project_section
+            and likes.project_id = keys.project_id
+    `;
 }
 
 module.exports = async function handler(request, response) {
@@ -65,13 +82,13 @@ module.exports = async function handler(request, response) {
         return sendJson(response, 405, { error: 'Método no permitido.' });
     }
 
-    const secretKey = process.env.SUPABASE_SECRET_KEY
-        || process.env.SUPABASE_SERVICE_ROLE_KEY;
-    if (!secretKey) {
-        return sendJson(response, 503, { error: 'La integración con Supabase todavía no está configurada.' });
+    const connectionString = process.env.DATABASE_URL;
+    if (!connectionString) {
+        return sendJson(response, 503, { error: 'La integración con Neon todavía no está configurada.' });
     }
 
     try {
+        const sql = neon(connectionString);
         const body = request.method === 'POST' ? readBody(request) : {};
         const params = new URL(request.url, 'https://vercel.local').searchParams;
         const type = request.method === 'GET' ? params.get('type') : body.type;
@@ -82,7 +99,7 @@ module.exports = async function handler(request, response) {
         }
 
         if (request.method === 'GET') {
-            const feedback = await getProjectFeedback(type, visitorId, secretKey);
+            const feedback = await getProjectFeedback(sql, type, visitorId);
             return sendJson(response, 200, { feedback });
         }
 
@@ -97,46 +114,34 @@ module.exports = async function handler(request, response) {
                 return sendJson(response, 400, { error: 'La calificación debe ser un número del 1 al 5.' });
             }
 
-            await supabaseRequest(
-                'project_ratings?on_conflict=project_type,project_section,project_id,visitor_id',
-                secretKey,
-                {
-                    method: 'POST',
-                    headers: { Prefer: 'resolution=merge-duplicates,return=minimal' },
-                    body: JSON.stringify({
-                        project_type: type,
-                        project_section: section,
-                        project_id: projectId,
-                        visitor_id: visitorId,
-                        rating: body.rating
-                    })
-                }
-            );
+            await sql`
+                insert into public.project_ratings (
+                    project_type, project_section, project_id, visitor_id, rating
+                ) values (
+                    ${type}, ${section}, ${projectId}, ${visitorId}::uuid, ${body.rating}
+                )
+                on conflict (project_type, project_section, project_id, visitor_id)
+                do update set rating = excluded.rating, updated_at = now()
+            `;
         } else if (body.action === 'like') {
             if (typeof body.liked !== 'boolean') {
                 return sendJson(response, 400, { error: 'El estado del Me gusta no es válido.' });
             }
 
-            await supabaseRequest(
-                'project_likes?on_conflict=project_type,project_section,project_id,visitor_id',
-                secretKey,
-                {
-                    method: 'POST',
-                    headers: { Prefer: 'resolution=merge-duplicates,return=minimal' },
-                    body: JSON.stringify({
-                        project_type: type,
-                        project_section: section,
-                        project_id: projectId,
-                        visitor_id: visitorId,
-                        liked: body.liked
-                    })
-                }
-            );
+            await sql`
+                insert into public.project_likes (
+                    project_type, project_section, project_id, visitor_id, liked
+                ) values (
+                    ${type}, ${section}, ${projectId}, ${visitorId}::uuid, ${body.liked}
+                )
+                on conflict (project_type, project_section, project_id, visitor_id)
+                do update set liked = excluded.liked, updated_at = now()
+            `;
         } else {
             return sendJson(response, 400, { error: 'Acción no válida.' });
         }
 
-        const feedback = await getProjectFeedback(type, visitorId, secretKey);
+        const feedback = await getProjectFeedback(sql, type, visitorId);
         return sendJson(response, 200, { feedback });
     } catch (error) {
         console.error('No se pudo procesar la interacción del proyecto:', error.message);

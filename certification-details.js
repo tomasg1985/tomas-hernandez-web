@@ -1,6 +1,8 @@
 const certificationDetails = document.getElementById('details-conainer');
 const detailStatus = document.getElementById('details-status');
 const detailsContent = document.getElementById('details-content');
+const detailBannerContainer = document.getElementById('detail-banner-container');
+const detailBannerImage = document.getElementById('detail-banner-image');
 
 let currentCertification = null;
 
@@ -35,6 +37,20 @@ function getCertificationId() {
 function renderCertificationDetails(certification) {
     const lang = getCurrentLang();
     const details = certification.details;
+    const title = certification.i18n?.[lang]?.title ?? certification.title;
+    const bannerImageSource = certification.banner_image
+        || certification.details?.banner_image
+        || './assets/banner-placeholder.svg';
+
+    if (detailBannerContainer && detailBannerImage) {
+        detailBannerContainer.hidden = false;
+        detailBannerImage.src = bannerImageSource;
+        detailBannerImage.alt = `Banner principal de ${title}`;
+        detailBannerImage.onerror = () => {
+            detailBannerImage.onerror = null;
+            detailBannerImage.src = './assets/banner-placeholder.svg';
+        };
+    }
 
     // Certificados que todavía no tienen datos de detalle cargados
     if (!details || !details.cover) {
@@ -48,7 +64,6 @@ function renderCertificationDetails(certification) {
     const images = [details.cover, ...gallery];
     const hasGallery = images.length > 1;
     const endDate = details.end_date || text.end_fallback || '--';
-    const title = certification.i18n?.[lang]?.title ?? certification.title;
 
     detailStatus.hidden = true;
     document.title = `${title} | Certificaciones`;
