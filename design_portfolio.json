@@ -727,6 +727,39 @@
     },
     {
         "id": 23,
+        "section": "social",
+        "project_tag": "Redes Sociales",
+        "condition": "Nuevo",
+        "show_condition": "false",
+        "rating": "4/5",
+        "title": "Selenios",
+        "description": "Selenios es una plataforma tecnológica argentina de reclutamiento impulsada por inteligencia artificial, enfocada en optimizar los procesos de selección de talento para empresas y equipos de recursos humanos...",
+        "published": "Publicado: 26 Nov 2026",
+        "in_progress": "false",
+        "last_updated": "Actualizado: --",
+        "update_note": "Actualizado ...",
+        "view_project": "#",
+        "tech_tags": ["INSTAGRAM", "IA"],
+        "keywords": ["social media", "ia", "software", "sistemas ats", "instagram"],
+        "i18n": {
+            "es": {
+                "title": "Selenios",
+                "description": "Selenios es una plataforma tecnológica argentina de reclutamiento impulsada por inteligencia artificial, enfocada en optimizar los procesos de selección de talento para empresas y equipos de recursos humanos...",
+                "published": "Publicado: 26 Nov 2026",
+                "tech_tags": ["INSTAGRAM", "IA"],
+                "keywords": ["social media", "ia", "software", "sistemas ats", "instagram"]
+            },
+            "en": {
+                "title": "Selenios",
+                "description": "Selenios is an Argentine AI-powered recruitment technology platform focused on optimizing talent selection processes for companies and human resources teams...",
+                "published": "Published: 26 Nov 2026",
+                "tech_tags": ["INSTAGRAM", "IA"],
+                "keywords": ["social media", "ai",  "software", "ats systems", "instagram"]
+            }
+        }
+    },
+    {
+        "id": 24,
         "section": "packaging",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",
@@ -759,7 +792,7 @@
         }
     },
     {
-        "id": 24,
+        "id": 25,
         "section": "packaging",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",

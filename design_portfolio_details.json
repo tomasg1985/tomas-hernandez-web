@@ -608,6 +608,33 @@
     },
     {
         "id": 23,
+        "section": "social",
+        "project_tag": "Redes Sociales",
+        "title": "Selenios",
+        "description": "<p>Selenios es una plataforma tecnológica argentina de reclutamiento impulsada por inteligencia artificial, enfocada en optimizar los procesos de selección de talento para empresas y equipos de recursos humanos.</p> <p>Este proyecto corresponde a una propuesta conceptual de contenido para redes sociales (carrusel de 6 placas), desarrollada como evaluación creativa dentro de un proceso de selección. Las piezas buscan comunicar de forma clara y directa los principales beneficios de la herramienta sin tratarse de una campaña comercial publicada por la marca.</p>",
+        "challenge_title": "El Desafío",
+        "challenge_description": "<p>El reto consistió en traducir funcionalidades técnicas de un software B2B de inteligencia artificial —como el filtrado automático de currículums, el pre-screening por WhatsApp, la búsqueda activa de talento pasivo y los scorecards de entrevista— en mensajes breves, comprensibles y orientados a la conversión</p> <p>El objetivo principal fue estructurar una narrativa visual en formato carrusel que captara la atención de líderes de recursos humanos, explicando cómo la plataforma agiliza la contratación sin perder el criterio humano.</p>",
+        "visual_title": "Desarrollo visual",
+        "visual_description": "<p>Se planteó una estética limpia, corporativa y moderna, propia del ecosistema SaaS tecnológico. Se utilizó una base luminosa con acentos en azul eléctrico y violeta alineados a la identidad de la marca, combinando tipografía de alto contraste para facilitar la lectura rápida en dispositivos móviles.</p> <p>A nivel compositivo, se integraron tarjetas minimalistas que simulan la interfaz del producto junto con fotografías de entornos laborales reales para humanizar la tecnología y guiar el recorrido visual desde el problema inicial hasta el llamado a la acción final.</p>",
+        "tools_title": "Herramientas y proceso",
+        "tools_description": "<p>El desarrollo integral del carrusel se realizó utilizando herramientas de diseño gráfico vectorial y composición digital (como Adobe Illustrator y Photoshop) para el armado de las grillas, la edición fotográfica y la creación de los elementos de interfaz.</p> <p>El proceso incluyó la definición de la estructura narrativa placa por placa, la redacción de los textos comerciales (copywriting) adaptados al público local y la exportación optimizada para redes sociales como LinkedIn e Instagram.</p>",
+        "result_title": "Resultado",
+        "result_description": "<p>Se obtuvo una serie de 6 piezas gráficas coherentes entre sí que funcionan como un embudo de comunicación completo: enganche inicial, presentación de soluciones por etapa y cierre orientado a agendar una demostración.</p> <p>Al tratarse de un ejercicio conceptual de evaluación y no de una campaña activa en pauta, no se incluyen métricas de rendimiento ni impacto comercial real.</p>",
+        "view_project": "#",
+        "tech_tags": [
+            "INSTAGRAM",
+            "IA"
+        ],
+        "banner_image": "./assets/banners/Propuesta1-01.png",
+        "capture-image": "./assets/banners/Propuesta3-01.png",
+        "gallery_images": [
+            "./assets/thumbnails/Carusel Selenios-02.jpg",
+            "./assets/thumbnails/Carusel Selenios-04.jpg",
+            "./assets/thumbnails/Carusel Selenios-06.jpg"
+        ]
+    },
+    {
+        "id": 24,
         "section": "packaging",
         "project_tag": "Empaques",
         "title": "Heker Fertilizantes",
@@ -634,7 +661,7 @@
         ]
     },
     {
-        "id": 24,
+        "id": 25,
         "section": "packaging",
         "project_tag": "Empaques",
         "title": "El Arrasador",
