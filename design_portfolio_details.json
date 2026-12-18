@@ -25,7 +25,22 @@
             "./assets/thumbnails/rapipago-thumbnails-02.jpg",
             "./assets/thumbnails/rapipago-thumbnails-04.jpg"
         ],
-        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1794357991/Motion_Graphic_Muestra_Publicidad_Rapipago.mp4"
+        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1794357991/Motion_Graphic_Muestra_Publicidad_Rapipago.mp4",
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 2,
@@ -55,7 +70,22 @@
             "./assets/thumbnails/pet-care-app-02.jpg",
             "./assets/thumbnails/pet-care-app-03.jpg"
         ],
-        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1794357864/Motion_Graphic_Pet_Care_App.mp4"
+        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1794357864/Motion_Graphic_Pet_Care_App.mp4",
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 3,
@@ -82,7 +112,22 @@
             "./assets/thumbnails/caminito.jpeg",
             "./assets/thumbnails/san-telmo.jpeg"
         ],
-        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1795310980/Reel_Experiencia_BS_AS.mp4"
+        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1795310980/Reel_Experiencia_BS_AS.mp4",
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 4,
@@ -111,7 +156,22 @@
             "./assets/thumbnails/post-cruz-roja-2.jpg",
             "./assets/thumbnails/post-cruz-roja-3.jpg"
         ],
-        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1795386528/Video_Cruz_Roja_Argentina.mp4"
+        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1795386528/Video_Cruz_Roja_Argentina.mp4",
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 5,
@@ -138,7 +198,22 @@
             "./assets/thumbnails/dunas-de-un-cuerpo-02.jpg",
             "./assets/thumbnails/dunas-de-un-cuerpo-03.jpg"
         ],
-        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1794860922/Proyecto_Mezcal_Dunas_de_un_Cuerpo.mp4"
+        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1794860922/Proyecto_Mezcal_Dunas_de_un_Cuerpo.mp4",
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 6,
@@ -166,7 +241,22 @@
             "./assets/thumbnails/poster-video-motivacional-02.jpg",
             "./assets/thumbnails/poster-video-motivacional-03.jpg"
         ],
-        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1794863914/Video_Motivacional.mp4"
+        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1794863914/Video_Motivacional.mp4",
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 7,
@@ -193,7 +283,22 @@
             "./assets/thumbnails/image_952c6378.jpg",
             "./assets/thumbnails/image_98ed116c.jpg"
         ],
-        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1795310652/Jazz_Boozz_Sesions.mp4"
+        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1795310652/Jazz_Boozz_Sesions.mp4",
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 8,
@@ -220,7 +325,22 @@
             "./assets/thumbnails/Una pausa deliciosa.jpg",
             "./assets/thumbnails/Pequeños placeres.jpg"
         ],
-        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1795316336/Reel_Chocolate.mp4"
+        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1795316336/Reel_Chocolate.mp4",
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 9,
@@ -247,7 +367,22 @@
             "./assets/thumbnails/Un placer en cada bocado.jpg",
             "./assets/thumbnails/Un placer en cada bocado.png"
         ],
-        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1795316344/Reel_Delice_Muffins.mp4"
+        "video_url": "https://res.cloudinary.com/hkraa2l3/video/upload/v1795316344/Reel_Delice_Muffins.mp4",
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 10,
@@ -275,7 +410,22 @@
             "./assets/thumbnails/Nuevas posibilidades redimensionado.jpg",
             "./assets/thumbnails/Espacio para crecer redimensionado.jpg",
             "./assets/thumbnails/Crecer desde el espacio redimensionado.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 11,
@@ -303,7 +453,22 @@
             "./assets/thumbnails/Cada conexión, parte de un gran sistema.jpg",
             "./assets/thumbnails/Soluciones especializadas para la complejidad.jpg",
             "./assets/thumbnails/Transformación de instalaciones industriales.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 12,
@@ -331,7 +496,22 @@
             "./assets/thumbnails/Redes sociales_Mesa de trabajo 1.jpg",
             "./assets/thumbnails/Redes sociales-03.jpg",
             "./assets/thumbnails/Redes sociales-07.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 13,
@@ -358,7 +538,22 @@
             "./assets/thumbnails/Planeación patrimonial.jpg",
             "./assets/thumbnails/Gestión financiera.jpg",
             "./assets/thumbnails/Creditos.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 14,
@@ -385,10 +580,68 @@
             "./assets/thumbnails/Uniformes corporativos e industriales.jpg",
             "./assets/thumbnails/Uniformes hospitalarios.jpg",
             "./assets/thumbnails/Variedad y funcionalidad.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 15,
+        "section": "branding",
+        "project_tag": "Branding de marca",
+        "title": "Enramio Servicios de Salud",
+        "description": "<p><strong>ENRAMIO by TECHFOUNDRYCO</strong> es una plataforma SaaS de gestión médica desarrollada desde cero con enfoque multiclínica, multiusuario, multiespecialidad y multisucursal, accesible desde navegadores web y adaptada a distintos dispositivos mediante entornos independientes por establecimiento. El proyecto nació para aliviar los cuellos de botella operativos y de comunicación entre profesionales de la salud, equipos administrativos y pacientes (de 18 a 70+ años). En su base contempla la gestión de turnos (solicitud, reagendado y cancelación), administración de pacientes y profesionales, y organización de sedes; y se proyecta de forma escalonada con integración a WhatsApp, notificaciones en tiempo real, videollamadas, portal de pacientes, asistentes/chatbots, información y comparación farmacológica, personalización White Label en planes pagos e inteligencia artificial orientada exclusivamente a apoyo operativo y automatización (sin sustituir el criterio médico ni realizar diagnósticos).</p>",
+        "challenge_title": "El Desafío",
+        "challenge_description": "<p>El sector sanitario enfrenta fragmentación administrativa, agendas desordenadas y fricción en la coordinación entre consultorios, centros médicos, clínicas y pacientes. El desafío consistió en diseñar una plataforma SaaS con base sólida y simplicidad de entrada para profesionales independientes y centros pequeños, pero con arquitectura preparada para escalar a operaciones multiclínica y multisucursal, contemplando además una identidad corporativa independiente (<strong>TECHFOUNDRYCO</strong>) que no limite la empresa a un único vertical y manteniendo una distinción transparente entre lo ya construido/base y las funcionalidades planificadas a futuro.</p>",
+        "visual_title": "Desarrollo visual",
+        "visual_description": "<p>El enfoque visual y de experiencia priorizó la claridad, la legibilidad y la accesibilidad para distintos perfiles etarios (18 a 70+ años), evitando interfaces saturadas o frialdad tecnológica. La estrategia de marca define dos polos coherentes: <strong>TECHFOUNDRYCO</strong> con una impronta sobria, estructurada y multisectorial, y <strong>ENRAMIO</strong> con una estética cercana, ordenada y confiable, preparada para soportar personalización White Label en planes comerciales seleccionados.</p>",
+        "tools_title": "Herramientas y proceso",
+        "tools_description": "<p>El trabajo articuló investigación y análisis competitivo del mercado HealthTech, definición de arquitectura de marca, posicionamiento, propuestas de valor y guías de comunicación, junto con el desarrollo técnico y de producto. En el plano de ingeniería y diseño se contemplan modelado de datos en PostgreSQL, implementación en Python, desarrollo web con HTML, CSS y JavaScript, y prototipado de interfaces en Figma, bajo un proceso iterativo que separa el núcleo actual de los módulos proyectados.</p>",
+        "result_title": "Resultado",
+        "result_description": "<p>Se consolidó una base estratégica, conceptual y técnica coherente para <strong>ENRAMIO by TECHFOUNDRYCO</strong>, con un marco de despliegue progresivo desde consultorios individuales y centros pequeños hacia clínicas medianas, hospitales y redes. A futuro, la hoja de ruta contempla consolidar la comunicación integrada (WhatsApp, videollamadas, portal de pacientes y asistentes), sumar consulta y comparación de medicamentos, habilitar White Label en planes pagos e incorporar IA operativa y predicción de ausentismo bajo estrictos límites éticos y de respaldo profesional.</p>",
+        "view_project": "#",
+        "tech_tags": [
+            "ILLUSTRATOR",
+            "INDESIGN",
+            "PHOTOSHOP"
+        ],
+        "banner_image": "./assets/banners/banner-de-producto-enramio.png",
+        "capture-image": "./assets/banners/banner-de-producto-enramio-2.png",
+        "gallery_images": [
+            "./assets/thumbnails/Post 1 enramio.png",
+            "./assets/thumbnails/Post 2 enramio.png",
+            "./assets/thumbnails/Post 4 enramio.png"
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
+    },
+    {
+        "id": 16,
         "section": "editorial",
         "project_tag": "Catalogo de productos",
         "title": "Modamex",
@@ -413,10 +666,25 @@
             "./assets/thumbnails/Uniformes para tu negocio.png",
             "./assets/thumbnails/Línea seguridad.png",
             "./assets/thumbnails/Confianza profesional.png"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
-        "id": 16,
+        "id": 17,
         "section": "editorial",
         "project_tag": "Catálogo de productos",
         "title": "Menelmec Solutions",
@@ -440,10 +708,25 @@
             "./assets/thumbnails/Uniformes corporativos e industriales.jpg",
             "./assets/thumbnails/Uniformes hospitalarios.jpg",
             "./assets/thumbnails/Variedad y funcionalidad.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
-        "id": 17,
+        "id": 18,
         "section": "social",
         "project_tag": "Redes Sociales",
         "title": "Deportones",
@@ -466,10 +749,25 @@
             "./assets/thumbnails/Placa 6.jpg",
             "./assets/thumbnails/Placas sin animacion-04.jpg",
             "./assets/thumbnails/Placas reseñas-05.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
-        "id": 18,
+        "id": 19,
         "section": "social",
         "project_tag": "Redes Sociales",
         "title": "Mafensa MX",
@@ -495,10 +793,25 @@
             "./assets/thumbnails/1 de Enero_Mesa de trabajo 1.jpg",
             "./assets/thumbnails/post surtimos tu negocio_Mesa de trabajo 1.jpg",
             "./assets/thumbnails/21 de Enero_Mesa de trabajo 1.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
-        "id": 19,
+        "id": 20,
         "section": "social",
         "project_tag": "Redes Sociales",
         "title": "Heker de México",
@@ -523,10 +836,25 @@
             "./assets/thumbnails/10 de Abril-05.jpg",
             "./assets/thumbnails/24 de Abril_Mesa de trabajo 1.jpg",
             "./assets/thumbnails/3 de Abril_Mesa de trabajo 1.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
-        "id": 20,
+        "id": 21,
         "section": "social",
         "project_tag": "Redes Sociales",
         "title": "Campoterra",
@@ -551,10 +879,25 @@
             "./assets/thumbnails/2 de Febrero_Mesa de trabajo 1.jpg",
             "./assets/thumbnails/13 de Febrero_Mesa de trabajo 1.jpg",
             "./assets/thumbnails/27 de Febrero_Mesa de trabajo 1.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
-        "id": 21,
+        "id": 22,
         "section": "social",
         "project_tag": "Redes Sociales",
         "title": "Auratech Studio",
@@ -578,10 +921,25 @@
             "./assets/thumbnails/773644160_18094412159533901_4636622424059932248_n.jpg",
             "./assets/thumbnails/774994731_18093952346533901_6307735870474785177_n.jpg",
             "./assets/thumbnails/779537409_1049569321161162_1349027376256184987_n.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
-        "id": 22,
+        "id": 23,
         "section": "social",
         "project_tag": "Redes Sociales",
         "title": "Jazz Boozz",
@@ -604,10 +962,25 @@
             "./assets/thumbnails/813282608_2257357671724131_6635792657299535991_n.jpg",
             "./assets/thumbnails/633101584_18426137497191186_5855326023610128065_n.jpg",
             "./assets/thumbnails/825327546_2279572002836031_1637894393244595323_n.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
-        "id": 23,
+        "id": 24,
         "section": "social",
         "project_tag": "Redes Sociales",
         "title": "Selenios",
@@ -631,10 +1004,25 @@
             "./assets/thumbnails/Carusel Selenios-02.jpg",
             "./assets/thumbnails/Carusel Selenios-04.jpg",
             "./assets/thumbnails/Carusel Selenios-06.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
-        "id": 24,
+        "id": 25,
         "section": "packaging",
         "project_tag": "Empaques",
         "title": "Heker Fertilizantes",
@@ -658,10 +1046,25 @@
             "./assets/thumbnails/empaques-heker_Mesa de trabajo 1.jpg",
             "./assets/thumbnails/empaques-heker-02.jpg",
             "./assets/thumbnails/empaques-heker-03.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
-        "id": 25,
+        "id": 26,
         "section": "packaging",
         "project_tag": "Empaques",
         "title": "El Arrasador",
@@ -686,6 +1089,21 @@
             "./assets/thumbnails/etiqueta-el-arrasador-01.jpg",
             "./assets/thumbnails/etiuqeta-el-arrasador-02.jpg",
             "./assets/thumbnails/etiuqeta-el-arrasador-03.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     }
 ]

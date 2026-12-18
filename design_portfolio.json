@@ -463,6 +463,39 @@
     },
     {
         "id": 15,
+        "section": "branding",
+        "project_tag": "Branding de marca",
+        "condition": "Desarrollo",
+        "show_condition": "true",
+        "rating": "4/5",
+        "title": "Enramio Servicios de Salud",
+        "description": "Plataforma SaaS medica multi clinica, multi especialidad, esta plataforma ha sido desarrollada desde cero con la finalidad de prestar un entorno multifuncional para el profesional de la salud y pacientes...",
+        "published": "--",
+        "in_progress": "false",
+        "last_updated": "Actualizado: 18 Dic 2026",
+        "update_note": "Actualizado ...",
+        "view_project": "#",
+        "tech_tags": ["ILLUSTRATOR", "INDESIGN", "PHOTOSHOP"],
+        "keywords": ["salud", "saas", "medicina", "servicios", "plataforma", "identidad de marca", "branding"],
+        "i18n": {
+            "es": {
+                "title": "Enramio Servicios de Salud",
+                "description": "Plataforma SaaS medica multi clinica, multi especialidad, esta plataforma ha sido desarrollada desde cero con la finalidad de prestar un entorno multifuncional para el profesional de la salud y pacientes...",
+                "published": "Publicado: --",
+                "tech_tags": ["ILLUSTRATOR", "INDESIGN", "PHOTOSHOP"],
+                "keywords": ["salud", "saas", "medicina", "servicios", "plataforma", "identidad de marca", "branding"]
+            },
+            "en": {
+                "title": "Enramio Health Services",
+                "description": "A multi-clinic, multi-specialty medical SaaS platform, developed from the ground up to provide a multifunctional environment for healthcare professionals and patients...",
+                "published": "Published: --",
+                "tech_tags": ["ILLUSTRATOR", "INDESIGN", "PHOTOSHOP"],
+                "keywords": ["salud", "saas", "medicina", "servicios", "plataforma", "identidad de marca", "branding"]
+            }
+        }
+    },
+    {
+        "id": 16,
         "section": "editorial",
         "project_tag": "Catálogo de productos",
         "condition": "Nuevo",
@@ -495,7 +528,7 @@
         }
     },
     {
-        "id": 16,
+        "id": 17,
         "section": "editorial",
         "project_tag": "Manual de uso de marca",
         "condition": "Nuevo",
@@ -528,7 +561,7 @@
         }
     },
     {
-        "id": 17,
+        "id": 18,
         "section": "social",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",
@@ -561,7 +594,7 @@
         }
     },
     {
-        "id": 18,
+        "id": 19,
         "section": "social",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",
@@ -594,7 +627,7 @@
         }
     },
     {
-        "id": 19,
+        "id": 20,
         "section": "social",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",
@@ -627,7 +660,7 @@
         }
     },
     {
-        "id": 20,
+        "id": 21,
         "section": "social",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",
@@ -660,7 +693,7 @@
         }
     },
     {
-        "id": 21,
+        "id": 22,
         "section": "social",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",
@@ -693,7 +726,7 @@
         }
     },
     {
-        "id": 22,
+        "id": 23,
         "section": "social",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",
@@ -726,7 +759,7 @@
         }
     },
     {
-        "id": 23,
+        "id": 24,
         "section": "social",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",
@@ -759,7 +792,7 @@
         }
     },
     {
-        "id": 24,
+        "id": 25,
         "section": "packaging",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",
@@ -792,7 +825,7 @@
         }
     },
     {
-        "id": 25,
+        "id": 26,
         "section": "packaging",
         "project_tag": "Redes Sociales",
         "condition": "Nuevo",

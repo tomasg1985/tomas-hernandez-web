@@ -26,7 +26,22 @@
             "./assets/thumbnails/TecPuntos.jpg",
             "./assets/thumbnails/Gaming.jpg",
             "./assets/thumbnails/Casa conectada.jpg"
-        ]
+        ],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 2,
@@ -50,7 +65,22 @@
             "APIREST"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 3,
@@ -73,7 +103,22 @@
             "WOOCOMMERCE"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 4,
@@ -95,7 +140,22 @@
             "ELEMENTOR"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 5,
@@ -120,7 +180,22 @@
             "VERCEL"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 6,
@@ -143,7 +218,22 @@
             "JAVASCRIPT"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 7,
@@ -170,7 +260,22 @@
             "DOCKER"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 8,
@@ -197,7 +302,22 @@
             "CSS"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 9,
@@ -225,7 +345,22 @@
             "CSS"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": "",
+                "challenge_title": "",
+                "challenge_description": "",
+                "visual_title": "",
+                "visual_description": "",
+                "tools_title": "",
+                "tools_description": "",
+                "result_title": "",
+                "result_description": ""
+            }
+        }
     },
     {
         "id": 10,
@@ -245,7 +380,14 @@
             "CSS"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": ""
+            }
+        }
     },
     {
         "id": 11,
@@ -258,7 +400,14 @@
             "FIGMA"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": ""
+            }
+        }
     },
     {
         "id": 12,
@@ -274,6 +423,13 @@
             "SERPER.DEV"
         ],
         "banner_image": "./assets/banner-placeholder.svg",
-        "gallery_images": []
+        "gallery_images": [],
+        "i18n": {
+            "en": {
+                "project_tag": "",
+                "title": "",
+                "description": ""
+            }
+        }
     }
 ]
